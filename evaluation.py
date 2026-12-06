@@ -34,7 +34,10 @@ def grade(case, skill, record):
         return "missing"
     if "error" in record:
         return "api_failure"
-    token = record["output"].strip().upper()
+    output = record.get("output")
+    if not isinstance(output, str):
+        return "invalid"
+    token = output.strip().upper()
     allowed = ("TOP", "BOTTOM") if skill == "count" else ("YES", "NO")
     if token not in allowed:
         return "invalid"
@@ -99,6 +102,12 @@ def check_ollama_model(model):
     return info
 
 
+def message_content(message):
+    if not isinstance(message, dict):
+        raise ValueError("Provider response has an invalid message")
+    return message.get("content") or ""
+
+
 def call_model(provider, model, question, image, secret, *, ollama_max_tokens=SETTINGS["max_tokens"]):
     encoded = base64.b64encode(image).decode("ascii") if image is not None else None
     if provider == "ollama":
@@ -113,7 +122,7 @@ def call_model(provider, model, question, image, secret, *, ollama_max_tokens=SE
             "options": {"num_predict": ollama_max_tokens, "temperature": SETTINGS["temperature"]},
         }
         raw = post_json(f"{OLLAMA_URL}/api/chat", payload, timeout=OLLAMA_SETTINGS["timeout_seconds"])
-        return {"output": raw["message"].get("content") or "", "raw": raw}
+        return {"output": message_content(raw["message"]), "raw": raw}
 
     settings = {key: SETTINGS[key] for key in ("max_tokens", "temperature")}
     if provider == "anthropic":
@@ -136,7 +145,7 @@ def call_model(provider, model, question, image, secret, *, ollama_max_tokens=SE
     if provider == "anthropic":
         output = "\n".join(part["text"] for part in raw["content"] if part["type"] == "text")
     else:
-        output = raw["choices"][0]["message"].get("content") or ""
+        output = message_content(raw["choices"][0]["message"])
     return {"output": output, "raw": raw}
 
 
@@ -177,7 +186,14 @@ def evaluate(args):
     if not lock_path.exists() or json.loads(lock_path.read_bytes()) != protocol:
         raise ValueError("Dataset or scoring lock missing or mismatched")
     pairs = manifest["pairs"]
-    if args.limit_pairs:
+    pair_id = getattr(args, "pair_id", None)
+    if pair_id is not None:
+        if args.limit_pairs is not None:
+            raise ValueError("Choose a specific pair or a limit per skill")
+        pairs = [pair for pair in pairs if pair["id"] == pair_id]
+        if not pairs:
+            raise ValueError(f"Unknown dataset pair: {pair_id}")
+    elif args.limit_pairs:
         pairs = [pair for skill in SKILLS
                  for pair in [item for item in pairs if item["skill"] == skill][:args.limit_pairs]]
     jobs = [(mode, pair, case) for pair in pairs for case in pair["cases"] for mode in MODES]
@@ -199,6 +215,8 @@ def evaluate(args):
                   shuffle_seed=args.shuffle_seed, limit_pairs_per_skill=args.limit_pairs,
                   chat_url=(os.getenv("SHELFCHECK_CHAT_URL", "https://api.openai.com/v1/chat/completions")
                             if args.provider == "chat" else None))
+    if pair_id is not None:
+        config["pair_id"] = pair_id
     if args.provider == "ollama":
         info = check_ollama_model(model)
         config["ollama"] = {"url": OLLAMA_URL, **OLLAMA_SETTINGS, "model_modified_at": info.get("modified_at")}
@@ -233,7 +251,10 @@ def execute(args, root, pairs, jobs, model, secret, budget, config, events, appe
     results = state["results"]
     ollama_config = config.get("ollama", {})
     model_options = {"ollama_max_tokens": ollama_config["max_tokens"]} if "max_tokens" in ollama_config else {}
+    access_error = None
     for mode, pair, case in jobs:
+        if access_error is not None or len(state["attempts"]) >= budget:
+            break
         job_id = f"{mode}/{case['id']}"
         if job_id in results and "error" not in results[job_id]:
             continue
@@ -256,6 +277,8 @@ def execute(args, root, pairs, jobs, model, secret, budget, config, events, appe
             except urllib.error.HTTPError as error:
                 reply = {"error": f"HTTP {error.code}", "raw": error.read().decode("utf-8", "replace")}
                 retry = error.code in (408, 429) or error.code >= 500
+                if error.code in (401, 403):
+                    access_error = reply["error"]
             except (OSError, ValueError, KeyError, IndexError, TypeError) as error:
                 reply = {"error": type(error).__name__}
                 retry = isinstance(error, OSError)
@@ -288,3 +311,5 @@ def execute(args, root, pairs, jobs, model, secret, budget, config, events, appe
     for mode in MODES:
         print(mode, report["scores"][mode]["all"])
     print(f"{report['kind']} | {len(state['attempts'])}/{budget} attempts")
+    if access_error is not None:
+        raise ValueError(f"Provider denied access ({access_error}). Check credentials and model access, then resume the saved run.")

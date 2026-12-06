@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f5f1">
+    <title>ShelfCheck &middot; Pair explorer</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>ShelfCheck <small>PAIR EXPLORER</small></span>
+      </a>
+      <span class="top-note"><span class="status-dot"></span> Local workspace</span>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <div class="eyebrow">
+            <span>VISUAL BENCHMARK</span>
+            <span class="eyebrow-line"></span>
+            <span>PAIR EXPLORER</span>
+          </div>
+          <h1>Compare shelf pairs</h1>
+          <p>Two shelves, one question. Compare the images and see whether a model follows the visual evidence.</p>
+        </div>
+      </section>
+      <div class="workspace">
+        <aside class="controls" aria-label="Pair and evaluation settings">
+          <div class="panel-heading">
+            <div><h2>Choose a pair</h2></div>
+            <span class="heading-icon" aria-hidden="true">&nearr;</span>
+          </div>
+          <p class="helper">Start with an example or generate a new shelf pair.</p>
+          <fieldset class="source-switch">
+            <legend class="sr-only">Pair source</legend>
+            <label>
+              <input type="radio" name="source" value="example" checked>
+              <span>Example</span>
+            </label>
+            <label>
+              <input type="radio" name="source" value="generated">
+              <span>Generate</span>
+            </label>
+          </fieldset>
+          <div id="example-fields">
+            <label for="example">Example pair</label>
+            <select id="example">
+              <option>Loading examples&hellip;</option>
+            </select>
+          </div>
+          <div id="generated-fields" hidden>
+            <label for="skill">Visual skill</label>
+            <select id="skill">
+              <option value="position">Position</option>
+              <option value="adjacency">Adjacency</option>
+              <option value="count">Count</option>
+            </select>
+            <label for="seed">Seed <span class="optional">&middot; repeatable</span></label>
+            <input id="seed" type="number" value="43" step="1">
+            <p class="field-hint">Use the same seed and skill to recreate a pair.</p>
+          </div>
+          <button id="load-pair" class="button secondary" type="button">Load pair <span aria-hidden="true">&nearr;</span></button>
+          <div class="divider"></div>
+          <div class="panel-heading">
+            <div><h2>Test a model</h2></div>
+          </div>
+          <p class="helper">Ask the same question about both images.</p>
+          <label for="provider">Evaluation mode</label>
+          <select id="provider">
+            <option value="demo">Scripted demo</option>
+            <option value="ollama">Local model &middot; Ollama</option>
+          </select>
+          <p id="provider-help" class="field-hint">The demo uses a fixed reply so you can see how scoring works.</p>
+          <div id="model-field" hidden>
+            <label for="model">Ollama vision model</label>
+            <input id="model" type="text" value="qwen3-vl:2b" autocomplete="off">
+            <p class="field-hint">Requires Ollama running locally with this image-capable model installed.</p>
+          </div>
+          <button id="evaluate" class="button primary" type="button" disabled>Run evaluation <span aria-hidden="true">&rarr;</span></button>
+          <p class="bottom-note">A pair is correct only when both answers are correct.</p>
+        </aside>
+        <section class="comparison" aria-label="Shelf comparison">
+          <div class="comparison-top">
+            <div>
+              <div class="eyebrow">
+                <span>THE COMPARISON</span>
+                <span class="eyebrow-line"></span>
+              </div>
+              <h2>Look closely.</h2>
+            </div>
+            <div id="pair-meta" class="pair-meta">Loading pair&hellip;</div>
+          </div>
+          <div class="question">
+            <div class="question-label"><span class="question-icon">?</span> SHARED QUESTION</div>
+            <p id="question">Loading your first pair&hellip;</p>
+          </div>
+          <div id="case-grid" class="case-grid">
+            <div class="empty">Loading shelf images&hellip;</div>
+          </div>
+          <div class="answer-bar">
+            <div>
+              <strong>Want to check your own answer?</strong>
+              <span>The answer key comes from the shelf layout.</span>
+            </div>
+            <button id="reveal" class="text-button" type="button" aria-controls="case-grid" aria-expanded="false" disabled>Reveal answer key <span aria-hidden="true">&darr;</span></button>
+          </div>
+          <section id="summary" class="summary" hidden aria-live="polite"></section>
+          <div id="notice" class="notice" role="status" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

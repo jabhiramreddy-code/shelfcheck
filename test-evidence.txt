@@ -10,3 +10,36 @@ for the same NO response.
 
 The environment blocked pip network access. Verification used installed
 Pillow and a locally available pytest via PYTHONPATH. No live API calls ran.
+
+December 6, 2026 regression check
+
+23 tests passed with Python 3.13.3, Pillow 11.3.0 and pytest 9.1.1.
+The new checks cover preservation of an unlocked dataset, stopping on a
+provider access error, resuming after access is restored, and grading a
+non-text response as invalid.
+
+Regenerated and validated all 60 held-out pairs in a fresh directory.
+The held-out manifest, scoring lock, and report from the 240-attempt offline
+fixture run matched the saved files byte for byte. Seed 43 again graded
+the same NO response correct on one image and wrong on the other.
+
+December 6, 2026 local browser UI verification
+
+Launched the one-pair browser UI on Windows Python 3.13 with
+`python -m shelfcheck_ui` at http://127.0.0.1:8765.
+The UI is served by Python's standard library and implemented with HTML, CSS,
+and JavaScript. All 31 pytest tests passed.
+
+In the browser, loaded both PNGs and revealed their references. Scripted
+scoring displayed correct and wrong per-image grades and a 0/1 pair result.
+The form handled an empty seed, then generated Count seed 43. At a narrow
+mobile viewport, the page had no horizontal overflow.
+
+A real-browser Ollama run with `qwen3-vl:2b` completed two image and two
+question-only requests. Image mode scored 2/2 answers correct and 1/1 pair
+correct. Question-only scored 0/2, with no valid answers. Desktop and mobile
+screenshots confirmed that the answer key and grades were readable. Verified
+that the full-size image link serves the original PNG.
+
+After the browser UI integration, reran the full 240-attempt offline CLI fixture.
+Its report matched the saved report byte for byte.

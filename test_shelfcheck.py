@@ -1,6 +1,7 @@
 import json
 from io import BytesIO
 from types import SimpleNamespace
+from urllib.error import HTTPError
 
 import pytest
 
@@ -40,6 +41,16 @@ def test_determinism(tmp_path):
     assert (a / "manifest.json").read_bytes() == (b / "manifest.json").read_bytes()
     assert all(path.read_bytes() == (b / "images" / path.name).read_bytes()
                for path in (a / "images").iterdir())
+
+
+def test_generation_preserves_an_existing_unlocked_dataset(tmp_path):
+    generate(tmp_path, 1000, 1)
+    original = (tmp_path / "manifest.json").read_bytes()
+    with pytest.raises(ValueError, match="fresh output directory"):
+        generate(tmp_path, 1001, 3)
+    assert (tmp_path / "manifest.json").read_bytes() == original
+    assert validate(tmp_path)["seed"] == 1000
+    assert len(list((tmp_path / "images").iterdir())) == 2
 
 
 @pytest.mark.parametrize("damage", ["answer", "question", "scene", "edit", "image", "identity"])
@@ -211,3 +222,35 @@ def test_live_retry_uses_budget_and_skips_completed(tmp_path, monkeypatch):
     assert len(seen) == len(state["attempts"]) == 5
     assert len(state["results"]) == 4
     assert all("error" not in response for response in state["results"].values())
+
+
+def test_provider_access_failure_stops_run_and_allows_resume(tmp_path, monkeypatch):
+    root, out = tmp_path / "data", tmp_path / "run"
+    generate(root, 1000, 1)
+    write_json(root / "lock.json", lock(root))
+    monkeypatch.setenv("SHELFCHECK_APPROVED_MODELS", "approved-test")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test-secret")
+    calls = []
+
+    def call(provider, model, question_text, image, secret):
+        calls.append(image)
+        if secret == "test-secret":
+            raise HTTPError("https://example.test", 403, "Denied", {}, BytesIO(b"Denied"))
+        return {"output": ["YES"] if len(calls) == 2 else "YES"}
+
+    monkeypatch.setattr("evaluation.call_model", call)
+    args = SimpleNamespace(dataset=root, out=out, provider="anthropic", model="approved-test",
+                           shuffle_seed=42, limit_pairs=None, request_budget=5, retries=2)
+    with pytest.raises(ValueError, match="Provider denied access.*HTTP 403"):
+        evaluate(args)
+    report = json.loads((out / "report.json").read_bytes())
+    assert len(calls) == report["attempts"] == 1
+    assert sum(report["scores"][mode]["all"]["missing"] for mode in ("image", "question")) == 3
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "corrected-test-secret")
+    evaluate(args)
+    report = json.loads((out / "report.json").read_bytes())
+    assert calls[0] == calls[1]
+    assert len(calls) == report["attempts"] == 5
+    assert sum(report["scores"][mode]["all"]["invalid"] for mode in ("image", "question")) == 1
+    assert sum(report["scores"][mode]["all"]["api_failure"] for mode in ("image", "question")) == 0

@@ -142,7 +142,12 @@ def render(scene):
 def generate(root, seed, count):
     if count < 1:
         raise ValueError("Pair count must be positive")
-    (root / "images").mkdir(parents=True, exist_ok=True)
+    if (root / "manifest.json").exists() or (root / "lock.json").exists():
+        raise ValueError(f"Dataset already exists at {root}. Choose a fresh output directory.")
+    try:
+        (root / "images").mkdir(parents=True)
+    except FileExistsError as error:
+        raise ValueError(f"Image output already exists at {root}. Choose a fresh output directory.") from error
     pairs = []
     for offset in range(count):
         case_seed = seed + offset

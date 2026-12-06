@@ -99,8 +99,6 @@ def main():
     args = parser.parse_args()
     try:
         if args.command in ("generate", "demo"):
-            if (args.out / "lock.json").exists():
-                raise ValueError("Choose a new output directory for generation")
             generate(args.out, args.seed, args.pairs if args.command == "generate" else 1)
             if args.command == "demo":
                 manifest = validate(args.out)

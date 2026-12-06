@@ -6,15 +6,15 @@ Innodata Frontier AI Hackathon 2026 · Track 2 Visual Task Factory
 
 ## Run locally
 
-Use Python 3.13 and run from the repository root. On Windows, use the virtual environment interpreter directly if activation is disabled.
+Use Python 3.13 and run from the repository root. Install the requirements into a virtual environment before starting the UI; the system Python may not have Pillow installed. On Windows, use the virtual environment interpreter directly so the right dependencies are used even if activation is disabled.
 
 ```powershell
-python -m venv .venv
-.venv/Scripts/python -m pip install -r requirements.txt
-.venv/Scripts/python -m pytest -q --basetemp .test-output
+py -3.13 -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements.txt
+.venv/Scripts/python.exe -m pytest -q --basetemp .test-output
 ```
 
-On macOS or Linux, substitute `.venv/bin/python`. The commands below use `python` from the activated environment. Use a fresh output directory for reproduction.
+On macOS or Linux, substitute `.venv/bin/python`. The commands below use `python` from the activated environment. Use a fresh output directory for reproduction. `generate` and `demo` reject directories containing an existing dataset or image output.
 
 ```powershell
 python -m shelfcheck_cli generate --seed 1000 --pairs 12 --out reproduced/dev
@@ -26,6 +26,16 @@ python -m shelfcheck_cli demo --seed 43 --out reproduced/demo
 ```
 
 The seed is the first pair's seed. Each subsequent pair increments it by one and cycles through position, adjacency, and count. Use a multiple of three for equal skill counts. Default benchmark splits use seeds **1000–1011** and **20000–20059**. On the verified environment, the held-out manifest SHA-256 is `c6645e416883036753b714e2878d2ce51e0e1e7935891b325fa4f49239acae57`. The manifest binds every PNG hash. Different Pillow or Python builds can change PNG encoding.
+
+## Run one pair in your browser
+
+Start the UI from the repository root using the same Python environment. On Windows, if you did not activate the environment, run:
+
+```powershell
+.venv/Scripts/python.exe -m shelfcheck_ui
+```
+
+Open [ShelfCheck on localhost](http://127.0.0.1:8765). Choose a saved example or generate a fresh pair, then reveal the answer key or run an evaluation. The scripted demo submits the same sample answer for both images. The Ollama option sends them to a local vision model and includes a question-only control. The default model is `qwen3-vl:2b`. Read the replies and grades next to the images. Use the command-line instructions for full benchmark runs and saved reports.
 
 ## Judge materials
 
@@ -72,3 +82,5 @@ python -m shelfcheck_cli evaluate --dataset datasets/heldout --provider $env:SHE
 Run the development smoke command first. Check its coverage and inspect provider usage in `run.json`. Multiply the smoke total by 20 for a first full-run token estimate, since each mode grows from 6 to 120 cases. Apply event rates to the input, cached input and output usage categories, then include headroom for retry charges. There is no observed cost estimate until the event model IDs, rates, and live smoke usage are available. Lower the request caps if the remaining event allotment is smaller. At the shown caps the maximum is 252 attempts per model including smoke and 504 for both models.
 
 Each cap is cumulative within its output directory and includes retries. To resume, repeat the same command. Completed responses, including invalid tokens, remain scored as observed. API failures are eligible for another attempt within the cap. Increase the cap only within the event allotment. The journal records each attempt before sending and reserves that attempt if the process is interrupted. Reports use planned denominators, so a capped run shows missing responses and reduced coverage. Do not use the development smoke report as held-out evidence.
+
+An HTTP 401 or 403 stops the current run and saves its partial report. Once credentials or access are corrected, repeat the command with the same output directory to resume within the remaining budget.
