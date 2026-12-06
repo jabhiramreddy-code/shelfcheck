@@ -1,0 +1,482 @@
+{"config": {"protocol": {"manifest_sha256": "c6645e416883036753b714e2878d2ce51e0e1e7935891b325fa4f49239acae57", "scoring": {"normalization": "Strip surrounding whitespace and uppercase. Require an exact allowed token.", "image_accuracy": "Correct responses divided by planned images. Invalid, failed, and missing score zero.", "paired_accuracy": "Pairs with both responses correct divided by planned pairs.", "coverage": "Valid answers divided by planned images. Pair coverage requires two valid answers.", "baseline": "Return YES for both binary cases and TOP for both count cases."}}, "provider": "fixture", "model": "fixture-v1", "settings": {"max_tokens": 64, "temperature": 0, "timeout_seconds": 45}, "shuffle_seed": 20261127, "limit_pairs_per_skill": null, "chat_url": null}}
+{"command": {"argv": ["C:\\Users\\rnira\\OneDrive\\Desktop\\Work\\tries\\new-things\\h2s\\sub-2026\\shelfcheck_cli.py", "evaluate", "--dataset", "datasets/heldout", "--provider", "fixture", "--out", "results/fixture", "--request-budget", "240"], "request_budget": 240, "retries": 2}}
+{"start": "question/00453a50a45ecdbea15e"}
+{"reply": {"output": "YES"}}
+{"start": "question/72d8acd6e75b8d4e8ff5"}
+{"reply": {"output": "YES"}}
+{"start": "question/916b024534b424945793"}
+{"reply": {"output": "YES"}}
+{"start": "question/b308e2e421e5b36de996"}
+{"reply": {"output": "YES"}}
+{"start": "image/de7fd82483730683b3c4"}
+{"reply": {"output": "NO"}}
+{"start": "question/58feb23d3f80c99ed9e8"}
+{"reply": {"output": "YES"}}
+{"start": "image/a03916ee2fe6aa76d928"}
+{"reply": {"output": "YES"}}
+{"start": "image/8f8049456ee379893626"}
+{"reply": {"output": "YES"}}
+{"start": "question/7fe824297424337f6d53"}
+{"reply": {"output": "YES"}}
+{"start": "image/6247e5c71bcca12fdf64"}
+{"reply": {"output": "YES"}}
+{"start": "question/28551c379a331e1e789f"}
+{"reply": {"output": "YES"}}
+{"start": "image/7b0a18ea469564b3522e"}
+{"reply": {"output": "YES"}}
+{"start": "question/5eb5a0c8e340cd2cdcba"}
+{"reply": {"output": "YES"}}
+{"start": "question/238987d3190a3737955c"}
+{"reply": {"output": "TOP"}}
+{"start": "question/760f2a7a771fc84f1b1f"}
+{"reply": {"output": "YES"}}
+{"start": "question/54b824a230981d4da37e"}
+{"reply": {"output": "YES"}}
+{"start": "question/c3d5a8a6a2837c2a1938"}
+{"reply": {"output": "TOP"}}
+{"start": "question/e83b1531fcf570d45277"}
+{"reply": {"output": "TOP"}}
+{"start": "question/e49169eda736786860d9"}
+{"reply": {"output": "TOP"}}
+{"start": "question/cae722a4b8e3b0ee35ae"}
+{"reply": {"output": "TOP"}}
+{"start": "question/b750fd328aee4524b81e"}
+{"reply": {"output": "TOP"}}
+{"start": "question/bf1a08d71a6f846b4bb4"}
+{"reply": {"output": "TOP"}}
+{"start": "image/38a55b7f16b65eb242c4"}
+{"reply": {"output": "YES"}}
+{"start": "image/de5f1a3a39efaf01c7c3"}
+{"reply": {"output": "NO"}}
+{"start": "image/6962a0e45a02648d3376"}
+{"reply": {"output": "YES"}}
+{"start": "image/91ca11e356cf6dc49c1a"}
+{"reply": {"output": "NO"}}
+{"start": "question/7f9d8faa2518e8e09df9"}
+{"reply": {"output": "YES"}}
+{"start": "image/69a4c859b10bf9f49563"}
+{"reply": {"output": "TOP"}}
+{"start": "question/633f7234dcf5fc717229"}
+{"reply": {"output": "TOP"}}
+{"start": "question/9b4c3741e8ed4c34d333"}
+{"reply": {"output": "YES"}}
+{"start": "question/a91b7f73e2eba66c56ef"}
+{"reply": {"output": "YES"}}
+{"start": "question/043a701025fad6421da8"}
+{"reply": {"output": "YES"}}
+{"start": "image/9d7c6a88caa9618e7667"}
+{"reply": {"output": "TOP"}}
+{"start": "question/ff66dc9753d8e5b8148f"}
+{"reply": {"output": "YES"}}
+{"start": "question/38a55b7f16b65eb242c4"}
+{"reply": {"output": "YES"}}
+{"start": "image/e83b1531fcf570d45277"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/9f99c51d8e965d9136d2"}
+{"reply": {"output": "YES"}}
+{"start": "question/73458e18aa0bf3c56a1c"}
+{"reply": {"output": "YES"}}
+{"start": "image/72f41972c94182ffd654"}
+{"reply": {"output": "TOP"}}
+{"start": "question/25d7aad107f738c56240"}
+{"reply": {"output": "YES"}}
+{"start": "question/74759a3ab1f8907762cf"}
+{"reply": {"output": "TOP"}}
+{"start": "image/fe1f2efc7a5af6286117"}
+{"reply": {"output": "YES"}}
+{"start": "question/7b0a18ea469564b3522e"}
+{"reply": {"output": "YES"}}
+{"start": "image/7a79269355ba2c4d0bcd"}
+{"reply": {"output": "YES"}}
+{"start": "image/4c7b7aa20bd7a2cd2732"}
+{"reply": {"output": "NO"}}
+{"start": "image/019a6fd5bd5e3a4d35ac"}
+{"reply": {"output": "YES"}}
+{"start": "image/0a40ed842e10203216ff"}
+{"reply": {"output": "YES"}}
+{"start": "question/b95b3da83271e2961e06"}
+{"reply": {"output": "YES"}}
+{"start": "question/8a02cfffd619757200de"}
+{"reply": {"output": "YES"}}
+{"start": "question/3644f40865dede94c680"}
+{"reply": {"output": "YES"}}
+{"start": "image/579d75b97f483c383888"}
+{"reply": {"output": "TOP"}}
+{"start": "question/91ca11e356cf6dc49c1a"}
+{"reply": {"output": "YES"}}
+{"start": "image/fb1d09be57dcd3655f60"}
+{"reply": {"output": "YES"}}
+{"start": "question/de5f1a3a39efaf01c7c3"}
+{"reply": {"output": "YES"}}
+{"start": "question/42041f79b8c087ca5317"}
+{"reply": {"output": "YES"}}
+{"start": "image/4754ef3bdce5f0464071"}
+{"reply": {"output": "YES"}}
+{"start": "question/579d75b97f483c383888"}
+{"reply": {"output": "TOP"}}
+{"start": "question/9f8078c0a332e3eff156"}
+{"reply": {"output": "YES"}}
+{"start": "image/c840ea5cf2119c03ed80"}
+{"reply": {"output": "YES"}}
+{"start": "question/6962a0e45a02648d3376"}
+{"reply": {"output": "YES"}}
+{"start": "question/2b7a0f84646268ad89e1"}
+{"reply": {"output": "YES"}}
+{"start": "question/d5ec1bffe23bbe5e3509"}
+{"reply": {"output": "YES"}}
+{"start": "image/7fe824297424337f6d53"}
+{"reply": {"output": "YES"}}
+{"start": "image/147b2d849ccd673878b7"}
+{"reply": {"output": "TOP"}}
+{"start": "question/825c06a32160bc5382b6"}
+{"reply": {"output": "YES"}}
+{"start": "image/a91b7f73e2eba66c56ef"}
+{"reply": {"output": "YES"}}
+{"start": "image/b8d48237e27db959fcba"}
+{"reply": {"output": "YES"}}
+{"start": "image/5eb5a0c8e340cd2cdcba"}
+{"reply": {"output": "NO"}}
+{"start": "question/87177bb85d7d897de8ce"}
+{"reply": {"output": "TOP"}}
+{"start": "image/f0b62331abb05cca9993"}
+{"reply": {"output": "TOP"}}
+{"start": "image/8dc1f198d621468ba2bd"}
+{"reply": {"output": "NO"}}
+{"start": "image/1f1d8effcc8c9c7ff89f"}
+{"reply": {"output": "YES"}}
+{"start": "question/92366cc88e66c0088ee5"}
+{"reply": {"output": "TOP"}}
+{"start": "image/825c06a32160bc5382b6"}
+{"reply": {"output": "YES"}}
+{"start": "question/8b1c05fe654ad122193a"}
+{"reply": {"output": "YES"}}
+{"start": "question/b6867a6545506e8233d3"}
+{"reply": {"output": "TOP"}}
+{"start": "question/d06f100d5e95dfc6ac2e"}
+{"reply": {"output": "TOP"}}
+{"start": "image/cae722a4b8e3b0ee35ae"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/f4415714011cffa80349"}
+{"reply": {"output": "YES"}}
+{"start": "question/6247e5c71bcca12fdf64"}
+{"reply": {"output": "YES"}}
+{"start": "image/4b06526f0bcea5bb9e80"}
+{"reply": {"output": "NO"}}
+{"start": "question/e87c8d22085f373480a4"}
+{"reply": {"output": "TOP"}}
+{"start": "image/74759a3ab1f8907762cf"}
+{"reply": {"output": "TOP"}}
+{"start": "question/704e28dee336cb08bfc1"}
+{"reply": {"output": "YES"}}
+{"start": "image/e759b515f2ab702f1c93"}
+{"reply": {"output": "TOP"}}
+{"start": "question/8f8049456ee379893626"}
+{"reply": {"output": "YES"}}
+{"start": "image/5a4b523100aa57895a25"}
+{"reply": {"output": "YES"}}
+{"start": "question/f1dc1c0fa33640573b92"}
+{"reply": {"output": "YES"}}
+{"start": "image/d06f100d5e95dfc6ac2e"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "image/72d8acd6e75b8d4e8ff5"}
+{"reply": {"output": "YES"}}
+{"start": "question/89d79e3a79adb8b6abcd"}
+{"reply": {"output": "YES"}}
+{"start": "image/f1dc1c0fa33640573b92"}
+{"reply": {"output": "YES"}}
+{"start": "question/b179efb907dfcd51a2b6"}
+{"reply": {"output": "TOP"}}
+{"start": "image/3644f40865dede94c680"}
+{"reply": {"output": "YES"}}
+{"start": "question/9d7c6a88caa9618e7667"}
+{"reply": {"output": "TOP"}}
+{"start": "image/633f7234dcf5fc717229"}
+{"reply": {"output": "TOP"}}
+{"start": "question/7bb21bc763f2f3077512"}
+{"reply": {"output": "TOP"}}
+{"start": "image/00453a50a45ecdbea15e"}
+{"reply": {"output": "NO"}}
+{"start": "question/4754ef3bdce5f0464071"}
+{"reply": {"output": "YES"}}
+{"start": "image/d6210e93231e9895d287"}
+{"reply": {"output": "YES"}}
+{"start": "question/147b2d849ccd673878b7"}
+{"reply": {"output": "TOP"}}
+{"start": "question/89d4e99926adab315e43"}
+{"reply": {"output": "YES"}}
+{"start": "image/86d741b0ac623e7a3893"}
+{"reply": {"output": "NO"}}
+{"start": "image/91047763727a1dd14d07"}
+{"reply": {"output": "TOP"}}
+{"start": "image/d83c8c9396b5cd803ba3"}
+{"reply": {"output": "YES"}}
+{"start": "question/d79e1ce6ec12ed48cb58"}
+{"reply": {"output": "YES"}}
+{"start": "image/73458e18aa0bf3c56a1c"}
+{"reply": {"output": "NO"}}
+{"start": "image/ac9bc8eb04e85bf72c65"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/c2fc9fda6e59349a6c77"}
+{"reply": {"output": "YES"}}
+{"start": "question/38a33ad4620bdde7042a"}
+{"reply": {"output": "TOP"}}
+{"start": "question/72f41972c94182ffd654"}
+{"reply": {"output": "TOP"}}
+{"start": "image/7bb21bc763f2f3077512"}
+{"reply": {"output": "TOP"}}
+{"start": "image/d4731a7d2444411be1e6"}
+{"reply": {"output": "NO"}}
+{"start": "question/4a163d68ebe384b1a8f9"}
+{"reply": {"output": "TOP"}}
+{"start": "image/760f2a7a771fc84f1b1f"}
+{"reply": {"output": "NO"}}
+{"start": "question/5a4b523100aa57895a25"}
+{"reply": {"output": "YES"}}
+{"start": "question/3727cdc49c436cfe1713"}
+{"reply": {"output": "YES"}}
+{"start": "image/89d4e99926adab315e43"}
+{"reply": {"output": "YES"}}
+{"start": "question/4c7b7aa20bd7a2cd2732"}
+{"reply": {"output": "YES"}}
+{"start": "image/74d6dfd4c5c135f0df65"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/234a3ff90de0356bc62c"}
+{"reply": {"output": "YES"}}
+{"start": "image/54b824a230981d4da37e"}
+{"reply": {"output": "YES"}}
+{"start": "image/42041f79b8c087ca5317"}
+{"reply": {"output": "YES"}}
+{"start": "image/e87c8d22085f373480a4"}
+{"reply": {"output": "TOP"}}
+{"start": "question/282ad4be6252377d2a61"}
+{"reply": {"output": "TOP"}}
+{"start": "image/3727cdc49c436cfe1713"}
+{"reply": {"output": "NO"}}
+{"start": "image/8a02cfffd619757200de"}
+{"reply": {"output": "NO"}}
+{"start": "image/234a3ff90de0356bc62c"}
+{"reply": {"output": "YES"}}
+{"start": "image/69437dab022f41df15a6"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/9d463351193d8ee17a8c"}
+{"reply": {"output": "YES"}}
+{"start": "image/a8d3c5c7066e1207a70d"}
+{"reply": {"output": "NO"}}
+{"start": "image/28551c379a331e1e789f"}
+{"reply": {"output": "NO"}}
+{"start": "image/c3d5a8a6a2837c2a1938"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/dd04cb793ac456f0af12"}
+{"reply": {"output": "YES"}}
+{"start": "question/979a8e910cda1c0d8cb6"}
+{"reply": {"output": "TOP"}}
+{"start": "question/85b1f68a75e0953e32e7"}
+{"reply": {"output": "YES"}}
+{"start": "image/8b1c05fe654ad122193a"}
+{"reply": {"output": "YES"}}
+{"start": "question/ac9bc8eb04e85bf72c65"}
+{"reply": {"output": "TOP"}}
+{"start": "question/ef607ebda1743dd69d76"}
+{"reply": {"output": "TOP"}}
+{"start": "question/60f9beaefff899aa8964"}
+{"reply": {"output": "YES"}}
+{"start": "question/5ebcb4c3120b95ea8e1c"}
+{"reply": {"output": "YES"}}
+{"start": "image/38a33ad4620bdde7042a"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/d6210e93231e9895d287"}
+{"reply": {"output": "YES"}}
+{"start": "image/bf1a08d71a6f846b4bb4"}
+{"reply": {"output": "TOP"}}
+{"start": "question/a8d3c5c7066e1207a70d"}
+{"reply": {"output": "YES"}}
+{"start": "image/29903585d096ed7baee4"}
+{"reply": {"output": "YES"}}
+{"start": "question/21061750c71d35611db0"}
+{"reply": {"output": "TOP"}}
+{"start": "image/9f99c51d8e965d9136d2"}
+{"reply": {"output": "NO"}}
+{"start": "question/4b607a50bc4b5d73fe8c"}
+{"reply": {"output": "TOP"}}
+{"start": "image/f4415714011cffa80349"}
+{"reply": {"output": "NO"}}
+{"start": "question/c840ea5cf2119c03ed80"}
+{"reply": {"output": "YES"}}
+{"start": "question/8a8d438e4a23153997ff"}
+{"reply": {"output": "TOP"}}
+{"start": "question/fe1f2efc7a5af6286117"}
+{"reply": {"output": "YES"}}
+{"start": "image/704e28dee336cb08bfc1"}
+{"reply": {"output": "YES"}}
+{"start": "image/72e3b5b23f0eeee31fd4"}
+{"reply": {"output": "NO"}}
+{"start": "question/1f1d8effcc8c9c7ff89f"}
+{"reply": {"output": "YES"}}
+{"start": "image/58feb23d3f80c99ed9e8"}
+{"reply": {"output": "YES"}}
+{"start": "question/53a448ed3dd6b340035f"}
+{"reply": {"output": "TOP"}}
+{"start": "image/b179efb907dfcd51a2b6"}
+{"reply": {"output": "TOP"}}
+{"start": "question/fb1d09be57dcd3655f60"}
+{"reply": {"output": "YES"}}
+{"start": "image/7f9d8faa2518e8e09df9"}
+{"reply": {"output": "YES"}}
+{"start": "question/e759b515f2ab702f1c93"}
+{"reply": {"output": "TOP"}}
+{"start": "image/169e391b3f6d8113a4ea"}
+{"reply": {"output": "YES"}}
+{"start": "image/dd04cb793ac456f0af12"}
+{"reply": {"output": "YES"}}
+{"start": "question/f7819d5fffc05907a807"}
+{"reply": {"output": "TOP"}}
+{"start": "question/03b17d872d633ab011fd"}
+{"reply": {"output": "YES"}}
+{"start": "image/916b024534b424945793"}
+{"reply": {"output": "NO"}}
+{"start": "image/6ec0526388f2c34bd700"}
+{"reply": {"output": "YES"}}
+{"start": "image/f7819d5fffc05907a807"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "image/92366cc88e66c0088ee5"}
+{"reply": {"output": "TOP"}}
+{"start": "question/72e3b5b23f0eeee31fd4"}
+{"reply": {"output": "YES"}}
+{"start": "image/60f9beaefff899aa8964"}
+{"reply": {"output": "NO"}}
+{"start": "question/69a4c859b10bf9f49563"}
+{"reply": {"output": "TOP"}}
+{"start": "image/2a5b30bd60adcc86f399"}
+{"reply": {"output": "YES"}}
+{"start": "image/b308e2e421e5b36de996"}
+{"reply": {"output": "YES"}}
+{"start": "question/a03916ee2fe6aa76d928"}
+{"reply": {"output": "YES"}}
+{"start": "question/d4731a7d2444411be1e6"}
+{"reply": {"output": "YES"}}
+{"start": "question/de7fd82483730683b3c4"}
+{"reply": {"output": "YES"}}
+{"start": "image/25d7aad107f738c56240"}
+{"reply": {"output": "NO"}}
+{"start": "image/9f8078c0a332e3eff156"}
+{"reply": {"output": "YES"}}
+{"start": "image/ff66dc9753d8e5b8148f"}
+{"reply": {"output": "YES"}}
+{"start": "question/f0b62331abb05cca9993"}
+{"reply": {"output": "TOP"}}
+{"start": "question/74d6dfd4c5c135f0df65"}
+{"reply": {"output": "TOP"}}
+{"start": "image/ef607ebda1743dd69d76"}
+{"reply": {"output": "TOP"}}
+{"start": "image/b750fd328aee4524b81e"}
+{"reply": {"output": "TOP"}}
+{"start": "image/4a163d68ebe384b1a8f9"}
+{"reply": {"output": "TOP"}}
+{"start": "question/c84bbb088b4ba53e6b7a"}
+{"reply": {"output": "YES"}}
+{"start": "question/5eac08ea052feada0b2c"}
+{"reply": {"output": "YES"}}
+{"start": "image/5ebcb4c3120b95ea8e1c"}
+{"reply": {"output": "YES"}}
+{"start": "image/2b7a0f84646268ad89e1"}
+{"reply": {"output": "YES"}}
+{"start": "question/063847d35ab0b10dae64"}
+{"reply": {"output": "YES"}}
+{"start": "image/21061750c71d35611db0"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/b92be19eea0a1cd3928e"}
+{"reply": {"output": "YES"}}
+{"start": "image/c84bbb088b4ba53e6b7a"}
+{"reply": {"output": "NO"}}
+{"start": "image/b95b3da83271e2961e06"}
+{"reply": {"output": "YES"}}
+{"start": "image/c2fc9fda6e59349a6c77"}
+{"reply": {"output": "YES"}}
+{"start": "image/89d79e3a79adb8b6abcd"}
+{"reply": {"output": "YES"}}
+{"start": "image/282ad4be6252377d2a61"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/29903585d096ed7baee4"}
+{"reply": {"output": "YES"}}
+{"start": "image/53a448ed3dd6b340035f"}
+{"reply": {"output": "TOP"}}
+{"start": "question/802506afe4eee3913adf"}
+{"reply": {"output": "TOP"}}
+{"start": "question/758b1fb98a5f9ae44b74"}
+{"reply": {"output": "YES"}}
+{"start": "question/2a5b30bd60adcc86f399"}
+{"reply": {"output": "YES"}}
+{"start": "question/91047763727a1dd14d07"}
+{"reply": {"output": "TOP"}}
+{"start": "image/215c94ceaf7b898c97a0"}
+{"reply": {"output": "TOP"}}
+{"start": "question/7a79269355ba2c4d0bcd"}
+{"reply": {"output": "YES"}}
+{"start": "image/9d463351193d8ee17a8c"}
+{"reply": {"output": "NO"}}
+{"start": "image/9b4c3741e8ed4c34d333"}
+{"reply": {"output": "YES"}}
+{"start": "question/d83c8c9396b5cd803ba3"}
+{"reply": {"output": "YES"}}
+{"start": "question/169e391b3f6d8113a4ea"}
+{"reply": {"output": "YES"}}
+{"start": "image/03b17d872d633ab011fd"}
+{"reply": {"output": "YES"}}
+{"start": "image/71235631d1b593154dc5"}
+{"reply": {"output": "NO"}}
+{"start": "question/71235631d1b593154dc5"}
+{"reply": {"output": "YES"}}
+{"start": "image/5eac08ea052feada0b2c"}
+{"reply": {"output": "YES"}}
+{"start": "question/6ec0526388f2c34bd700"}
+{"reply": {"output": "YES"}}
+{"start": "image/4b607a50bc4b5d73fe8c"}
+{"reply": {"output": "TOP"}}
+{"start": "question/215c94ceaf7b898c97a0"}
+{"reply": {"output": "TOP"}}
+{"start": "question/8dc1f198d621468ba2bd"}
+{"reply": {"output": "YES"}}
+{"start": "image/b6867a6545506e8233d3"}
+{"reply": {"output": "TOP"}}
+{"start": "image/d79e1ce6ec12ed48cb58"}
+{"reply": {"output": "YES"}}
+{"start": "image/802506afe4eee3913adf"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "image/979a8e910cda1c0d8cb6"}
+{"reply": {"output": "TOP"}}
+{"start": "image/ae36bfc5d2827d8e86e7"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "image/87177bb85d7d897de8ce"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "question/86d741b0ac623e7a3893"}
+{"reply": {"output": "YES"}}
+{"start": "question/69437dab022f41df15a6"}
+{"reply": {"output": "TOP"}}
+{"start": "image/8a8d438e4a23153997ff"}
+{"reply": {"output": "TOP"}}
+{"start": "image/238987d3190a3737955c"}
+{"reply": {"output": "TOP"}}
+{"start": "image/b92be19eea0a1cd3928e"}
+{"reply": {"output": "NO"}}
+{"start": "image/043a701025fad6421da8"}
+{"reply": {"output": "NO"}}
+{"start": "image/85b1f68a75e0953e32e7"}
+{"reply": {"output": "NO"}}
+{"start": "image/063847d35ab0b10dae64"}
+{"reply": {"output": "YES"}}
+{"start": "question/4b06526f0bcea5bb9e80"}
+{"reply": {"output": "YES"}}
+{"start": "image/e49169eda736786860d9"}
+{"reply": {"output": "BOTTOM"}}
+{"start": "image/758b1fb98a5f9ae44b74"}
+{"reply": {"output": "YES"}}
+{"start": "question/0a40ed842e10203216ff"}
+{"reply": {"output": "YES"}}
+{"start": "question/b8d48237e27db959fcba"}
+{"reply": {"output": "YES"}}
+{"start": "image/d5ec1bffe23bbe5e3509"}
+{"reply": {"output": "YES"}}
+{"start": "question/019a6fd5bd5e3a4d35ac"}
+{"reply": {"output": "YES"}}
+{"start": "question/ae36bfc5d2827d8e86e7"}
+{"reply": {"output": "TOP"}}

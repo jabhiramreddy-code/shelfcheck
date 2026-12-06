@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>ShelfCheck samples</title>
+<style>body{background:#f6f3ec;color:#182725;font:17px system-ui;margin:32px auto;max-width:1200px;padding:0 16px}
+article{border-top:1px solid #95aaa1;padding:12px 0 24px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+figure{margin:0}img{width:100%;height:auto}figcaption{font:14px monospace;padding-top:6px}
+@media(max-width:600px){.pair{grid-template-columns:1fr}}</style>
+<h1>ShelfCheck sample pairs</h1><p>Select an image to inspect its original resolution.</p>
+<h2>Position</h2>
+<article><h3>p43</h3><p>On the top shelf, is VELTO to the left of UMBERA? Reply with YES or NO only.</p><div class='pair'><figure><a href="60dd1cf38a9ab291aad1.png"><img src="60dd1cf38a9ab291aad1.png" alt="Shelf 1"></a><figcaption>60dd1cf38a9ab291aad1 · NO</figcaption></figure><figure><a href="d9a2cccbeea6322fb224.png"><img src="d9a2cccbeea6322fb224.png" alt="Shelf 2"></a><figcaption>d9a2cccbeea6322fb224 · YES</figcaption></figure></div><button type="button">Reveal reference answers</button></article>
+<h2>Adjacency</h2>
+<h2>Count</h2>
+<style>article:not(.revealed) figcaption{visibility:hidden}
+button{margin-top:12px;padding:8px 12px;font:inherit;cursor:pointer}</style>
+<script>
+for (const button of document.querySelectorAll("article button")) {
+  button.addEventListener("click", () => {
+    button.closest("article").classList.add("revealed");
+    button.hidden = true;
+  });
+}
+</script>
+</html>

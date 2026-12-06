@@ -1,0 +1,12 @@
+..................                                                       [100%]
+18 passed in 1.35s
+
+Clean-source reproduction with Python 3.13.3, Pillow 11.3.0 and pytest 9.1.1.
+Both dataset manifests, the held-out scoring lock and the held-out fixture
+report reproduced byte for byte. Validation passed for 12 development pairs
+and 60 held-out pairs. Fixture smoke completed 12 attempts. The held-out
+fixture completed 240 attempts. Seed 43 demo printed correct and wrong grades
+for the same NO response.
+
+The environment blocked pip network access. Verification used installed
+Pillow and a locally available pytest via PYTHONPATH. No live API calls ran.

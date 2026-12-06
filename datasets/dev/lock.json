@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "456b7877d1cadee68cbb15e23771bdba3f865483e583a0a7f178b5196d3ac16c",
+  "scoring": {
+    "baseline": "Return YES for both binary cases and TOP for both count cases.",
+    "coverage": "Valid answers divided by planned images. Pair coverage requires two valid answers.",
+    "image_accuracy": "Correct responses divided by planned images. Invalid, failed, and missing score zero.",
+    "normalization": "Strip surrounding whitespace and uppercase. Require an exact allowed token.",
+    "paired_accuracy": "Pairs with both responses correct divided by planned pairs."
+  }
+}

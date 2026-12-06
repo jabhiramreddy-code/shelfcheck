@@ -1,0 +1,1726 @@
+{
+  "attempts": [
+    {
+      "job": "question/00453a50a45ecdbea15e",
+      "output": "YES"
+    },
+    {
+      "job": "question/72d8acd6e75b8d4e8ff5",
+      "output": "YES"
+    },
+    {
+      "job": "question/916b024534b424945793",
+      "output": "YES"
+    },
+    {
+      "job": "question/b308e2e421e5b36de996",
+      "output": "YES"
+    },
+    {
+      "job": "image/de7fd82483730683b3c4",
+      "output": "NO"
+    },
+    {
+      "job": "question/58feb23d3f80c99ed9e8",
+      "output": "YES"
+    },
+    {
+      "job": "image/a03916ee2fe6aa76d928",
+      "output": "YES"
+    },
+    {
+      "job": "image/8f8049456ee379893626",
+      "output": "YES"
+    },
+    {
+      "job": "question/7fe824297424337f6d53",
+      "output": "YES"
+    },
+    {
+      "job": "image/6247e5c71bcca12fdf64",
+      "output": "YES"
+    },
+    {
+      "job": "question/28551c379a331e1e789f",
+      "output": "YES"
+    },
+    {
+      "job": "image/7b0a18ea469564b3522e",
+      "output": "YES"
+    },
+    {
+      "job": "question/5eb5a0c8e340cd2cdcba",
+      "output": "YES"
+    },
+    {
+      "job": "question/238987d3190a3737955c",
+      "output": "TOP"
+    },
+    {
+      "job": "question/760f2a7a771fc84f1b1f",
+      "output": "YES"
+    },
+    {
+      "job": "question/54b824a230981d4da37e",
+      "output": "YES"
+    },
+    {
+      "job": "question/c3d5a8a6a2837c2a1938",
+      "output": "TOP"
+    },
+    {
+      "job": "question/e83b1531fcf570d45277",
+      "output": "TOP"
+    },
+    {
+      "job": "question/e49169eda736786860d9",
+      "output": "TOP"
+    },
+    {
+      "job": "question/cae722a4b8e3b0ee35ae",
+      "output": "TOP"
+    },
+    {
+      "job": "question/b750fd328aee4524b81e",
+      "output": "TOP"
+    },
+    {
+      "job": "question/bf1a08d71a6f846b4bb4",
+      "output": "TOP"
+    },
+    {
+      "job": "image/38a55b7f16b65eb242c4",
+      "output": "YES"
+    },
+    {
+      "job": "image/de5f1a3a39efaf01c7c3",
+      "output": "NO"
+    },
+    {
+      "job": "image/6962a0e45a02648d3376",
+      "output": "YES"
+    },
+    {
+      "job": "image/91ca11e356cf6dc49c1a",
+      "output": "NO"
+    },
+    {
+      "job": "question/7f9d8faa2518e8e09df9",
+      "output": "YES"
+    },
+    {
+      "job": "image/69a4c859b10bf9f49563",
+      "output": "TOP"
+    },
+    {
+      "job": "question/633f7234dcf5fc717229",
+      "output": "TOP"
+    },
+    {
+      "job": "question/9b4c3741e8ed4c34d333",
+      "output": "YES"
+    },
+    {
+      "job": "question/a91b7f73e2eba66c56ef",
+      "output": "YES"
+    },
+    {
+      "job": "question/043a701025fad6421da8",
+      "output": "YES"
+    },
+    {
+      "job": "image/9d7c6a88caa9618e7667",
+      "output": "TOP"
+    },
+    {
+      "job": "question/ff66dc9753d8e5b8148f",
+      "output": "YES"
+    },
+    {
+      "job": "question/38a55b7f16b65eb242c4",
+      "output": "YES"
+    },
+    {
+      "job": "image/e83b1531fcf570d45277",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/9f99c51d8e965d9136d2",
+      "output": "YES"
+    },
+    {
+      "job": "question/73458e18aa0bf3c56a1c",
+      "output": "YES"
+    },
+    {
+      "job": "image/72f41972c94182ffd654",
+      "output": "TOP"
+    },
+    {
+      "job": "question/25d7aad107f738c56240",
+      "output": "YES"
+    },
+    {
+      "job": "question/74759a3ab1f8907762cf",
+      "output": "TOP"
+    },
+    {
+      "job": "image/fe1f2efc7a5af6286117",
+      "output": "YES"
+    },
+    {
+      "job": "question/7b0a18ea469564b3522e",
+      "output": "YES"
+    },
+    {
+      "job": "image/7a79269355ba2c4d0bcd",
+      "output": "YES"
+    },
+    {
+      "job": "image/4c7b7aa20bd7a2cd2732",
+      "output": "NO"
+    },
+    {
+      "job": "image/019a6fd5bd5e3a4d35ac",
+      "output": "YES"
+    },
+    {
+      "job": "image/0a40ed842e10203216ff",
+      "output": "YES"
+    },
+    {
+      "job": "question/b95b3da83271e2961e06",
+      "output": "YES"
+    },
+    {
+      "job": "question/8a02cfffd619757200de",
+      "output": "YES"
+    },
+    {
+      "job": "question/3644f40865dede94c680",
+      "output": "YES"
+    },
+    {
+      "job": "image/579d75b97f483c383888",
+      "output": "TOP"
+    },
+    {
+      "job": "question/91ca11e356cf6dc49c1a",
+      "output": "YES"
+    },
+    {
+      "job": "image/fb1d09be57dcd3655f60",
+      "output": "YES"
+    },
+    {
+      "job": "question/de5f1a3a39efaf01c7c3",
+      "output": "YES"
+    },
+    {
+      "job": "question/42041f79b8c087ca5317",
+      "output": "YES"
+    },
+    {
+      "job": "image/4754ef3bdce5f0464071",
+      "output": "YES"
+    },
+    {
+      "job": "question/579d75b97f483c383888",
+      "output": "TOP"
+    },
+    {
+      "job": "question/9f8078c0a332e3eff156",
+      "output": "YES"
+    },
+    {
+      "job": "image/c840ea5cf2119c03ed80",
+      "output": "YES"
+    },
+    {
+      "job": "question/6962a0e45a02648d3376",
+      "output": "YES"
+    },
+    {
+      "job": "question/2b7a0f84646268ad89e1",
+      "output": "YES"
+    },
+    {
+      "job": "question/d5ec1bffe23bbe5e3509",
+      "output": "YES"
+    },
+    {
+      "job": "image/7fe824297424337f6d53",
+      "output": "YES"
+    },
+    {
+      "job": "image/147b2d849ccd673878b7",
+      "output": "TOP"
+    },
+    {
+      "job": "question/825c06a32160bc5382b6",
+      "output": "YES"
+    },
+    {
+      "job": "image/a91b7f73e2eba66c56ef",
+      "output": "YES"
+    },
+    {
+      "job": "image/b8d48237e27db959fcba",
+      "output": "YES"
+    },
+    {
+      "job": "image/5eb5a0c8e340cd2cdcba",
+      "output": "NO"
+    },
+    {
+      "job": "question/87177bb85d7d897de8ce",
+      "output": "TOP"
+    },
+    {
+      "job": "image/f0b62331abb05cca9993",
+      "output": "TOP"
+    },
+    {
+      "job": "image/8dc1f198d621468ba2bd",
+      "output": "NO"
+    },
+    {
+      "job": "image/1f1d8effcc8c9c7ff89f",
+      "output": "YES"
+    },
+    {
+      "job": "question/92366cc88e66c0088ee5",
+      "output": "TOP"
+    },
+    {
+      "job": "image/825c06a32160bc5382b6",
+      "output": "YES"
+    },
+    {
+      "job": "question/8b1c05fe654ad122193a",
+      "output": "YES"
+    },
+    {
+      "job": "question/b6867a6545506e8233d3",
+      "output": "TOP"
+    },
+    {
+      "job": "question/d06f100d5e95dfc6ac2e",
+      "output": "TOP"
+    },
+    {
+      "job": "image/cae722a4b8e3b0ee35ae",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/f4415714011cffa80349",
+      "output": "YES"
+    },
+    {
+      "job": "question/6247e5c71bcca12fdf64",
+      "output": "YES"
+    },
+    {
+      "job": "image/4b06526f0bcea5bb9e80",
+      "output": "NO"
+    },
+    {
+      "job": "question/e87c8d22085f373480a4",
+      "output": "TOP"
+    },
+    {
+      "job": "image/74759a3ab1f8907762cf",
+      "output": "TOP"
+    },
+    {
+      "job": "question/704e28dee336cb08bfc1",
+      "output": "YES"
+    },
+    {
+      "job": "image/e759b515f2ab702f1c93",
+      "output": "TOP"
+    },
+    {
+      "job": "question/8f8049456ee379893626",
+      "output": "YES"
+    },
+    {
+      "job": "image/5a4b523100aa57895a25",
+      "output": "YES"
+    },
+    {
+      "job": "question/f1dc1c0fa33640573b92",
+      "output": "YES"
+    },
+    {
+      "job": "image/d06f100d5e95dfc6ac2e",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "image/72d8acd6e75b8d4e8ff5",
+      "output": "YES"
+    },
+    {
+      "job": "question/89d79e3a79adb8b6abcd",
+      "output": "YES"
+    },
+    {
+      "job": "image/f1dc1c0fa33640573b92",
+      "output": "YES"
+    },
+    {
+      "job": "question/b179efb907dfcd51a2b6",
+      "output": "TOP"
+    },
+    {
+      "job": "image/3644f40865dede94c680",
+      "output": "YES"
+    },
+    {
+      "job": "question/9d7c6a88caa9618e7667",
+      "output": "TOP"
+    },
+    {
+      "job": "image/633f7234dcf5fc717229",
+      "output": "TOP"
+    },
+    {
+      "job": "question/7bb21bc763f2f3077512",
+      "output": "TOP"
+    },
+    {
+      "job": "image/00453a50a45ecdbea15e",
+      "output": "NO"
+    },
+    {
+      "job": "question/4754ef3bdce5f0464071",
+      "output": "YES"
+    },
+    {
+      "job": "image/d6210e93231e9895d287",
+      "output": "YES"
+    },
+    {
+      "job": "question/147b2d849ccd673878b7",
+      "output": "TOP"
+    },
+    {
+      "job": "question/89d4e99926adab315e43",
+      "output": "YES"
+    },
+    {
+      "job": "image/86d741b0ac623e7a3893",
+      "output": "NO"
+    },
+    {
+      "job": "image/91047763727a1dd14d07",
+      "output": "TOP"
+    },
+    {
+      "job": "image/d83c8c9396b5cd803ba3",
+      "output": "YES"
+    },
+    {
+      "job": "question/d79e1ce6ec12ed48cb58",
+      "output": "YES"
+    },
+    {
+      "job": "image/73458e18aa0bf3c56a1c",
+      "output": "NO"
+    },
+    {
+      "job": "image/ac9bc8eb04e85bf72c65",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/c2fc9fda6e59349a6c77",
+      "output": "YES"
+    },
+    {
+      "job": "question/38a33ad4620bdde7042a",
+      "output": "TOP"
+    },
+    {
+      "job": "question/72f41972c94182ffd654",
+      "output": "TOP"
+    },
+    {
+      "job": "image/7bb21bc763f2f3077512",
+      "output": "TOP"
+    },
+    {
+      "job": "image/d4731a7d2444411be1e6",
+      "output": "NO"
+    },
+    {
+      "job": "question/4a163d68ebe384b1a8f9",
+      "output": "TOP"
+    },
+    {
+      "job": "image/760f2a7a771fc84f1b1f",
+      "output": "NO"
+    },
+    {
+      "job": "question/5a4b523100aa57895a25",
+      "output": "YES"
+    },
+    {
+      "job": "question/3727cdc49c436cfe1713",
+      "output": "YES"
+    },
+    {
+      "job": "image/89d4e99926adab315e43",
+      "output": "YES"
+    },
+    {
+      "job": "question/4c7b7aa20bd7a2cd2732",
+      "output": "YES"
+    },
+    {
+      "job": "image/74d6dfd4c5c135f0df65",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/234a3ff90de0356bc62c",
+      "output": "YES"
+    },
+    {
+      "job": "image/54b824a230981d4da37e",
+      "output": "YES"
+    },
+    {
+      "job": "image/42041f79b8c087ca5317",
+      "output": "YES"
+    },
+    {
+      "job": "image/e87c8d22085f373480a4",
+      "output": "TOP"
+    },
+    {
+      "job": "question/282ad4be6252377d2a61",
+      "output": "TOP"
+    },
+    {
+      "job": "image/3727cdc49c436cfe1713",
+      "output": "NO"
+    },
+    {
+      "job": "image/8a02cfffd619757200de",
+      "output": "NO"
+    },
+    {
+      "job": "image/234a3ff90de0356bc62c",
+      "output": "YES"
+    },
+    {
+      "job": "image/69437dab022f41df15a6",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/9d463351193d8ee17a8c",
+      "output": "YES"
+    },
+    {
+      "job": "image/a8d3c5c7066e1207a70d",
+      "output": "NO"
+    },
+    {
+      "job": "image/28551c379a331e1e789f",
+      "output": "NO"
+    },
+    {
+      "job": "image/c3d5a8a6a2837c2a1938",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/dd04cb793ac456f0af12",
+      "output": "YES"
+    },
+    {
+      "job": "question/979a8e910cda1c0d8cb6",
+      "output": "TOP"
+    },
+    {
+      "job": "question/85b1f68a75e0953e32e7",
+      "output": "YES"
+    },
+    {
+      "job": "image/8b1c05fe654ad122193a",
+      "output": "YES"
+    },
+    {
+      "job": "question/ac9bc8eb04e85bf72c65",
+      "output": "TOP"
+    },
+    {
+      "job": "question/ef607ebda1743dd69d76",
+      "output": "TOP"
+    },
+    {
+      "job": "question/60f9beaefff899aa8964",
+      "output": "YES"
+    },
+    {
+      "job": "question/5ebcb4c3120b95ea8e1c",
+      "output": "YES"
+    },
+    {
+      "job": "image/38a33ad4620bdde7042a",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/d6210e93231e9895d287",
+      "output": "YES"
+    },
+    {
+      "job": "image/bf1a08d71a6f846b4bb4",
+      "output": "TOP"
+    },
+    {
+      "job": "question/a8d3c5c7066e1207a70d",
+      "output": "YES"
+    },
+    {
+      "job": "image/29903585d096ed7baee4",
+      "output": "YES"
+    },
+    {
+      "job": "question/21061750c71d35611db0",
+      "output": "TOP"
+    },
+    {
+      "job": "image/9f99c51d8e965d9136d2",
+      "output": "NO"
+    },
+    {
+      "job": "question/4b607a50bc4b5d73fe8c",
+      "output": "TOP"
+    },
+    {
+      "job": "image/f4415714011cffa80349",
+      "output": "NO"
+    },
+    {
+      "job": "question/c840ea5cf2119c03ed80",
+      "output": "YES"
+    },
+    {
+      "job": "question/8a8d438e4a23153997ff",
+      "output": "TOP"
+    },
+    {
+      "job": "question/fe1f2efc7a5af6286117",
+      "output": "YES"
+    },
+    {
+      "job": "image/704e28dee336cb08bfc1",
+      "output": "YES"
+    },
+    {
+      "job": "image/72e3b5b23f0eeee31fd4",
+      "output": "NO"
+    },
+    {
+      "job": "question/1f1d8effcc8c9c7ff89f",
+      "output": "YES"
+    },
+    {
+      "job": "image/58feb23d3f80c99ed9e8",
+      "output": "YES"
+    },
+    {
+      "job": "question/53a448ed3dd6b340035f",
+      "output": "TOP"
+    },
+    {
+      "job": "image/b179efb907dfcd51a2b6",
+      "output": "TOP"
+    },
+    {
+      "job": "question/fb1d09be57dcd3655f60",
+      "output": "YES"
+    },
+    {
+      "job": "image/7f9d8faa2518e8e09df9",
+      "output": "YES"
+    },
+    {
+      "job": "question/e759b515f2ab702f1c93",
+      "output": "TOP"
+    },
+    {
+      "job": "image/169e391b3f6d8113a4ea",
+      "output": "YES"
+    },
+    {
+      "job": "image/dd04cb793ac456f0af12",
+      "output": "YES"
+    },
+    {
+      "job": "question/f7819d5fffc05907a807",
+      "output": "TOP"
+    },
+    {
+      "job": "question/03b17d872d633ab011fd",
+      "output": "YES"
+    },
+    {
+      "job": "image/916b024534b424945793",
+      "output": "NO"
+    },
+    {
+      "job": "image/6ec0526388f2c34bd700",
+      "output": "YES"
+    },
+    {
+      "job": "image/f7819d5fffc05907a807",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "image/92366cc88e66c0088ee5",
+      "output": "TOP"
+    },
+    {
+      "job": "question/72e3b5b23f0eeee31fd4",
+      "output": "YES"
+    },
+    {
+      "job": "image/60f9beaefff899aa8964",
+      "output": "NO"
+    },
+    {
+      "job": "question/69a4c859b10bf9f49563",
+      "output": "TOP"
+    },
+    {
+      "job": "image/2a5b30bd60adcc86f399",
+      "output": "YES"
+    },
+    {
+      "job": "image/b308e2e421e5b36de996",
+      "output": "YES"
+    },
+    {
+      "job": "question/a03916ee2fe6aa76d928",
+      "output": "YES"
+    },
+    {
+      "job": "question/d4731a7d2444411be1e6",
+      "output": "YES"
+    },
+    {
+      "job": "question/de7fd82483730683b3c4",
+      "output": "YES"
+    },
+    {
+      "job": "image/25d7aad107f738c56240",
+      "output": "NO"
+    },
+    {
+      "job": "image/9f8078c0a332e3eff156",
+      "output": "YES"
+    },
+    {
+      "job": "image/ff66dc9753d8e5b8148f",
+      "output": "YES"
+    },
+    {
+      "job": "question/f0b62331abb05cca9993",
+      "output": "TOP"
+    },
+    {
+      "job": "question/74d6dfd4c5c135f0df65",
+      "output": "TOP"
+    },
+    {
+      "job": "image/ef607ebda1743dd69d76",
+      "output": "TOP"
+    },
+    {
+      "job": "image/b750fd328aee4524b81e",
+      "output": "TOP"
+    },
+    {
+      "job": "image/4a163d68ebe384b1a8f9",
+      "output": "TOP"
+    },
+    {
+      "job": "question/c84bbb088b4ba53e6b7a",
+      "output": "YES"
+    },
+    {
+      "job": "question/5eac08ea052feada0b2c",
+      "output": "YES"
+    },
+    {
+      "job": "image/5ebcb4c3120b95ea8e1c",
+      "output": "YES"
+    },
+    {
+      "job": "image/2b7a0f84646268ad89e1",
+      "output": "YES"
+    },
+    {
+      "job": "question/063847d35ab0b10dae64",
+      "output": "YES"
+    },
+    {
+      "job": "image/21061750c71d35611db0",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/b92be19eea0a1cd3928e",
+      "output": "YES"
+    },
+    {
+      "job": "image/c84bbb088b4ba53e6b7a",
+      "output": "NO"
+    },
+    {
+      "job": "image/b95b3da83271e2961e06",
+      "output": "YES"
+    },
+    {
+      "job": "image/c2fc9fda6e59349a6c77",
+      "output": "YES"
+    },
+    {
+      "job": "image/89d79e3a79adb8b6abcd",
+      "output": "YES"
+    },
+    {
+      "job": "image/282ad4be6252377d2a61",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/29903585d096ed7baee4",
+      "output": "YES"
+    },
+    {
+      "job": "image/53a448ed3dd6b340035f",
+      "output": "TOP"
+    },
+    {
+      "job": "question/802506afe4eee3913adf",
+      "output": "TOP"
+    },
+    {
+      "job": "question/758b1fb98a5f9ae44b74",
+      "output": "YES"
+    },
+    {
+      "job": "question/2a5b30bd60adcc86f399",
+      "output": "YES"
+    },
+    {
+      "job": "question/91047763727a1dd14d07",
+      "output": "TOP"
+    },
+    {
+      "job": "image/215c94ceaf7b898c97a0",
+      "output": "TOP"
+    },
+    {
+      "job": "question/7a79269355ba2c4d0bcd",
+      "output": "YES"
+    },
+    {
+      "job": "image/9d463351193d8ee17a8c",
+      "output": "NO"
+    },
+    {
+      "job": "image/9b4c3741e8ed4c34d333",
+      "output": "YES"
+    },
+    {
+      "job": "question/d83c8c9396b5cd803ba3",
+      "output": "YES"
+    },
+    {
+      "job": "question/169e391b3f6d8113a4ea",
+      "output": "YES"
+    },
+    {
+      "job": "image/03b17d872d633ab011fd",
+      "output": "YES"
+    },
+    {
+      "job": "image/71235631d1b593154dc5",
+      "output": "NO"
+    },
+    {
+      "job": "question/71235631d1b593154dc5",
+      "output": "YES"
+    },
+    {
+      "job": "image/5eac08ea052feada0b2c",
+      "output": "YES"
+    },
+    {
+      "job": "question/6ec0526388f2c34bd700",
+      "output": "YES"
+    },
+    {
+      "job": "image/4b607a50bc4b5d73fe8c",
+      "output": "TOP"
+    },
+    {
+      "job": "question/215c94ceaf7b898c97a0",
+      "output": "TOP"
+    },
+    {
+      "job": "question/8dc1f198d621468ba2bd",
+      "output": "YES"
+    },
+    {
+      "job": "image/b6867a6545506e8233d3",
+      "output": "TOP"
+    },
+    {
+      "job": "image/d79e1ce6ec12ed48cb58",
+      "output": "YES"
+    },
+    {
+      "job": "image/802506afe4eee3913adf",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "image/979a8e910cda1c0d8cb6",
+      "output": "TOP"
+    },
+    {
+      "job": "image/ae36bfc5d2827d8e86e7",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "image/87177bb85d7d897de8ce",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "question/86d741b0ac623e7a3893",
+      "output": "YES"
+    },
+    {
+      "job": "question/69437dab022f41df15a6",
+      "output": "TOP"
+    },
+    {
+      "job": "image/8a8d438e4a23153997ff",
+      "output": "TOP"
+    },
+    {
+      "job": "image/238987d3190a3737955c",
+      "output": "TOP"
+    },
+    {
+      "job": "image/b92be19eea0a1cd3928e",
+      "output": "NO"
+    },
+    {
+      "job": "image/043a701025fad6421da8",
+      "output": "NO"
+    },
+    {
+      "job": "image/85b1f68a75e0953e32e7",
+      "output": "NO"
+    },
+    {
+      "job": "image/063847d35ab0b10dae64",
+      "output": "YES"
+    },
+    {
+      "job": "question/4b06526f0bcea5bb9e80",
+      "output": "YES"
+    },
+    {
+      "job": "image/e49169eda736786860d9",
+      "output": "BOTTOM"
+    },
+    {
+      "job": "image/758b1fb98a5f9ae44b74",
+      "output": "YES"
+    },
+    {
+      "job": "question/0a40ed842e10203216ff",
+      "output": "YES"
+    },
+    {
+      "job": "question/b8d48237e27db959fcba",
+      "output": "YES"
+    },
+    {
+      "job": "image/d5ec1bffe23bbe5e3509",
+      "output": "YES"
+    },
+    {
+      "job": "question/019a6fd5bd5e3a4d35ac",
+      "output": "YES"
+    },
+    {
+      "job": "question/ae36bfc5d2827d8e86e7",
+      "output": "TOP"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\rnira\\OneDrive\\Desktop\\Work\\tries\\new-things\\h2s\\sub-2026\\shelfcheck_cli.py",
+        "evaluate",
+        "--dataset",
+        "datasets/heldout",
+        "--provider",
+        "fixture",
+        "--out",
+        "results/fixture",
+        "--request-budget",
+        "240"
+      ],
+      "request_budget": 240,
+      "retries": 2
+    }
+  ],
+  "config": {
+    "chat_url": null,
+    "limit_pairs_per_skill": null,
+    "model": "fixture-v1",
+    "protocol": {
+      "manifest_sha256": "c6645e416883036753b714e2878d2ce51e0e1e7935891b325fa4f49239acae57",
+      "scoring": {
+        "baseline": "Return YES for both binary cases and TOP for both count cases.",
+        "coverage": "Valid answers divided by planned images. Pair coverage requires two valid answers.",
+        "image_accuracy": "Correct responses divided by planned images. Invalid, failed, and missing score zero.",
+        "normalization": "Strip surrounding whitespace and uppercase. Require an exact allowed token.",
+        "paired_accuracy": "Pairs with both responses correct divided by planned pairs."
+      }
+    },
+    "provider": "fixture",
+    "settings": {
+      "max_tokens": 64,
+      "temperature": 0,
+      "timeout_seconds": 45
+    },
+    "shuffle_seed": 20261127
+  },
+  "results": {
+    "image/00453a50a45ecdbea15e": {
+      "output": "NO"
+    },
+    "image/019a6fd5bd5e3a4d35ac": {
+      "output": "YES"
+    },
+    "image/03b17d872d633ab011fd": {
+      "output": "YES"
+    },
+    "image/043a701025fad6421da8": {
+      "output": "NO"
+    },
+    "image/063847d35ab0b10dae64": {
+      "output": "YES"
+    },
+    "image/0a40ed842e10203216ff": {
+      "output": "YES"
+    },
+    "image/147b2d849ccd673878b7": {
+      "output": "TOP"
+    },
+    "image/169e391b3f6d8113a4ea": {
+      "output": "YES"
+    },
+    "image/1f1d8effcc8c9c7ff89f": {
+      "output": "YES"
+    },
+    "image/21061750c71d35611db0": {
+      "output": "BOTTOM"
+    },
+    "image/215c94ceaf7b898c97a0": {
+      "output": "TOP"
+    },
+    "image/234a3ff90de0356bc62c": {
+      "output": "YES"
+    },
+    "image/238987d3190a3737955c": {
+      "output": "TOP"
+    },
+    "image/25d7aad107f738c56240": {
+      "output": "NO"
+    },
+    "image/282ad4be6252377d2a61": {
+      "output": "BOTTOM"
+    },
+    "image/28551c379a331e1e789f": {
+      "output": "NO"
+    },
+    "image/29903585d096ed7baee4": {
+      "output": "YES"
+    },
+    "image/2a5b30bd60adcc86f399": {
+      "output": "YES"
+    },
+    "image/2b7a0f84646268ad89e1": {
+      "output": "YES"
+    },
+    "image/3644f40865dede94c680": {
+      "output": "YES"
+    },
+    "image/3727cdc49c436cfe1713": {
+      "output": "NO"
+    },
+    "image/38a33ad4620bdde7042a": {
+      "output": "BOTTOM"
+    },
+    "image/38a55b7f16b65eb242c4": {
+      "output": "YES"
+    },
+    "image/42041f79b8c087ca5317": {
+      "output": "YES"
+    },
+    "image/4754ef3bdce5f0464071": {
+      "output": "YES"
+    },
+    "image/4a163d68ebe384b1a8f9": {
+      "output": "TOP"
+    },
+    "image/4b06526f0bcea5bb9e80": {
+      "output": "NO"
+    },
+    "image/4b607a50bc4b5d73fe8c": {
+      "output": "TOP"
+    },
+    "image/4c7b7aa20bd7a2cd2732": {
+      "output": "NO"
+    },
+    "image/53a448ed3dd6b340035f": {
+      "output": "TOP"
+    },
+    "image/54b824a230981d4da37e": {
+      "output": "YES"
+    },
+    "image/579d75b97f483c383888": {
+      "output": "TOP"
+    },
+    "image/58feb23d3f80c99ed9e8": {
+      "output": "YES"
+    },
+    "image/5a4b523100aa57895a25": {
+      "output": "YES"
+    },
+    "image/5eac08ea052feada0b2c": {
+      "output": "YES"
+    },
+    "image/5eb5a0c8e340cd2cdcba": {
+      "output": "NO"
+    },
+    "image/5ebcb4c3120b95ea8e1c": {
+      "output": "YES"
+    },
+    "image/60f9beaefff899aa8964": {
+      "output": "NO"
+    },
+    "image/6247e5c71bcca12fdf64": {
+      "output": "YES"
+    },
+    "image/633f7234dcf5fc717229": {
+      "output": "TOP"
+    },
+    "image/69437dab022f41df15a6": {
+      "output": "BOTTOM"
+    },
+    "image/6962a0e45a02648d3376": {
+      "output": "YES"
+    },
+    "image/69a4c859b10bf9f49563": {
+      "output": "TOP"
+    },
+    "image/6ec0526388f2c34bd700": {
+      "output": "YES"
+    },
+    "image/704e28dee336cb08bfc1": {
+      "output": "YES"
+    },
+    "image/71235631d1b593154dc5": {
+      "output": "NO"
+    },
+    "image/72d8acd6e75b8d4e8ff5": {
+      "output": "YES"
+    },
+    "image/72e3b5b23f0eeee31fd4": {
+      "output": "NO"
+    },
+    "image/72f41972c94182ffd654": {
+      "output": "TOP"
+    },
+    "image/73458e18aa0bf3c56a1c": {
+      "output": "NO"
+    },
+    "image/74759a3ab1f8907762cf": {
+      "output": "TOP"
+    },
+    "image/74d6dfd4c5c135f0df65": {
+      "output": "BOTTOM"
+    },
+    "image/758b1fb98a5f9ae44b74": {
+      "output": "YES"
+    },
+    "image/760f2a7a771fc84f1b1f": {
+      "output": "NO"
+    },
+    "image/7a79269355ba2c4d0bcd": {
+      "output": "YES"
+    },
+    "image/7b0a18ea469564b3522e": {
+      "output": "YES"
+    },
+    "image/7bb21bc763f2f3077512": {
+      "output": "TOP"
+    },
+    "image/7f9d8faa2518e8e09df9": {
+      "output": "YES"
+    },
+    "image/7fe824297424337f6d53": {
+      "output": "YES"
+    },
+    "image/802506afe4eee3913adf": {
+      "output": "BOTTOM"
+    },
+    "image/825c06a32160bc5382b6": {
+      "output": "YES"
+    },
+    "image/85b1f68a75e0953e32e7": {
+      "output": "NO"
+    },
+    "image/86d741b0ac623e7a3893": {
+      "output": "NO"
+    },
+    "image/87177bb85d7d897de8ce": {
+      "output": "BOTTOM"
+    },
+    "image/89d4e99926adab315e43": {
+      "output": "YES"
+    },
+    "image/89d79e3a79adb8b6abcd": {
+      "output": "YES"
+    },
+    "image/8a02cfffd619757200de": {
+      "output": "NO"
+    },
+    "image/8a8d438e4a23153997ff": {
+      "output": "TOP"
+    },
+    "image/8b1c05fe654ad122193a": {
+      "output": "YES"
+    },
+    "image/8dc1f198d621468ba2bd": {
+      "output": "NO"
+    },
+    "image/8f8049456ee379893626": {
+      "output": "YES"
+    },
+    "image/91047763727a1dd14d07": {
+      "output": "TOP"
+    },
+    "image/916b024534b424945793": {
+      "output": "NO"
+    },
+    "image/91ca11e356cf6dc49c1a": {
+      "output": "NO"
+    },
+    "image/92366cc88e66c0088ee5": {
+      "output": "TOP"
+    },
+    "image/979a8e910cda1c0d8cb6": {
+      "output": "TOP"
+    },
+    "image/9b4c3741e8ed4c34d333": {
+      "output": "YES"
+    },
+    "image/9d463351193d8ee17a8c": {
+      "output": "NO"
+    },
+    "image/9d7c6a88caa9618e7667": {
+      "output": "TOP"
+    },
+    "image/9f8078c0a332e3eff156": {
+      "output": "YES"
+    },
+    "image/9f99c51d8e965d9136d2": {
+      "output": "NO"
+    },
+    "image/a03916ee2fe6aa76d928": {
+      "output": "YES"
+    },
+    "image/a8d3c5c7066e1207a70d": {
+      "output": "NO"
+    },
+    "image/a91b7f73e2eba66c56ef": {
+      "output": "YES"
+    },
+    "image/ac9bc8eb04e85bf72c65": {
+      "output": "BOTTOM"
+    },
+    "image/ae36bfc5d2827d8e86e7": {
+      "output": "BOTTOM"
+    },
+    "image/b179efb907dfcd51a2b6": {
+      "output": "TOP"
+    },
+    "image/b308e2e421e5b36de996": {
+      "output": "YES"
+    },
+    "image/b6867a6545506e8233d3": {
+      "output": "TOP"
+    },
+    "image/b750fd328aee4524b81e": {
+      "output": "TOP"
+    },
+    "image/b8d48237e27db959fcba": {
+      "output": "YES"
+    },
+    "image/b92be19eea0a1cd3928e": {
+      "output": "NO"
+    },
+    "image/b95b3da83271e2961e06": {
+      "output": "YES"
+    },
+    "image/bf1a08d71a6f846b4bb4": {
+      "output": "TOP"
+    },
+    "image/c2fc9fda6e59349a6c77": {
+      "output": "YES"
+    },
+    "image/c3d5a8a6a2837c2a1938": {
+      "output": "BOTTOM"
+    },
+    "image/c840ea5cf2119c03ed80": {
+      "output": "YES"
+    },
+    "image/c84bbb088b4ba53e6b7a": {
+      "output": "NO"
+    },
+    "image/cae722a4b8e3b0ee35ae": {
+      "output": "BOTTOM"
+    },
+    "image/d06f100d5e95dfc6ac2e": {
+      "output": "BOTTOM"
+    },
+    "image/d4731a7d2444411be1e6": {
+      "output": "NO"
+    },
+    "image/d5ec1bffe23bbe5e3509": {
+      "output": "YES"
+    },
+    "image/d6210e93231e9895d287": {
+      "output": "YES"
+    },
+    "image/d79e1ce6ec12ed48cb58": {
+      "output": "YES"
+    },
+    "image/d83c8c9396b5cd803ba3": {
+      "output": "YES"
+    },
+    "image/dd04cb793ac456f0af12": {
+      "output": "YES"
+    },
+    "image/de5f1a3a39efaf01c7c3": {
+      "output": "NO"
+    },
+    "image/de7fd82483730683b3c4": {
+      "output": "NO"
+    },
+    "image/e49169eda736786860d9": {
+      "output": "BOTTOM"
+    },
+    "image/e759b515f2ab702f1c93": {
+      "output": "TOP"
+    },
+    "image/e83b1531fcf570d45277": {
+      "output": "BOTTOM"
+    },
+    "image/e87c8d22085f373480a4": {
+      "output": "TOP"
+    },
+    "image/ef607ebda1743dd69d76": {
+      "output": "TOP"
+    },
+    "image/f0b62331abb05cca9993": {
+      "output": "TOP"
+    },
+    "image/f1dc1c0fa33640573b92": {
+      "output": "YES"
+    },
+    "image/f4415714011cffa80349": {
+      "output": "NO"
+    },
+    "image/f7819d5fffc05907a807": {
+      "output": "BOTTOM"
+    },
+    "image/fb1d09be57dcd3655f60": {
+      "output": "YES"
+    },
+    "image/fe1f2efc7a5af6286117": {
+      "output": "YES"
+    },
+    "image/ff66dc9753d8e5b8148f": {
+      "output": "YES"
+    },
+    "question/00453a50a45ecdbea15e": {
+      "output": "YES"
+    },
+    "question/019a6fd5bd5e3a4d35ac": {
+      "output": "YES"
+    },
+    "question/03b17d872d633ab011fd": {
+      "output": "YES"
+    },
+    "question/043a701025fad6421da8": {
+      "output": "YES"
+    },
+    "question/063847d35ab0b10dae64": {
+      "output": "YES"
+    },
+    "question/0a40ed842e10203216ff": {
+      "output": "YES"
+    },
+    "question/147b2d849ccd673878b7": {
+      "output": "TOP"
+    },
+    "question/169e391b3f6d8113a4ea": {
+      "output": "YES"
+    },
+    "question/1f1d8effcc8c9c7ff89f": {
+      "output": "YES"
+    },
+    "question/21061750c71d35611db0": {
+      "output": "TOP"
+    },
+    "question/215c94ceaf7b898c97a0": {
+      "output": "TOP"
+    },
+    "question/234a3ff90de0356bc62c": {
+      "output": "YES"
+    },
+    "question/238987d3190a3737955c": {
+      "output": "TOP"
+    },
+    "question/25d7aad107f738c56240": {
+      "output": "YES"
+    },
+    "question/282ad4be6252377d2a61": {
+      "output": "TOP"
+    },
+    "question/28551c379a331e1e789f": {
+      "output": "YES"
+    },
+    "question/29903585d096ed7baee4": {
+      "output": "YES"
+    },
+    "question/2a5b30bd60adcc86f399": {
+      "output": "YES"
+    },
+    "question/2b7a0f84646268ad89e1": {
+      "output": "YES"
+    },
+    "question/3644f40865dede94c680": {
+      "output": "YES"
+    },
+    "question/3727cdc49c436cfe1713": {
+      "output": "YES"
+    },
+    "question/38a33ad4620bdde7042a": {
+      "output": "TOP"
+    },
+    "question/38a55b7f16b65eb242c4": {
+      "output": "YES"
+    },
+    "question/42041f79b8c087ca5317": {
+      "output": "YES"
+    },
+    "question/4754ef3bdce5f0464071": {
+      "output": "YES"
+    },
+    "question/4a163d68ebe384b1a8f9": {
+      "output": "TOP"
+    },
+    "question/4b06526f0bcea5bb9e80": {
+      "output": "YES"
+    },
+    "question/4b607a50bc4b5d73fe8c": {
+      "output": "TOP"
+    },
+    "question/4c7b7aa20bd7a2cd2732": {
+      "output": "YES"
+    },
+    "question/53a448ed3dd6b340035f": {
+      "output": "TOP"
+    },
+    "question/54b824a230981d4da37e": {
+      "output": "YES"
+    },
+    "question/579d75b97f483c383888": {
+      "output": "TOP"
+    },
+    "question/58feb23d3f80c99ed9e8": {
+      "output": "YES"
+    },
+    "question/5a4b523100aa57895a25": {
+      "output": "YES"
+    },
+    "question/5eac08ea052feada0b2c": {
+      "output": "YES"
+    },
+    "question/5eb5a0c8e340cd2cdcba": {
+      "output": "YES"
+    },
+    "question/5ebcb4c3120b95ea8e1c": {
+      "output": "YES"
+    },
+    "question/60f9beaefff899aa8964": {
+      "output": "YES"
+    },
+    "question/6247e5c71bcca12fdf64": {
+      "output": "YES"
+    },
+    "question/633f7234dcf5fc717229": {
+      "output": "TOP"
+    },
+    "question/69437dab022f41df15a6": {
+      "output": "TOP"
+    },
+    "question/6962a0e45a02648d3376": {
+      "output": "YES"
+    },
+    "question/69a4c859b10bf9f49563": {
+      "output": "TOP"
+    },
+    "question/6ec0526388f2c34bd700": {
+      "output": "YES"
+    },
+    "question/704e28dee336cb08bfc1": {
+      "output": "YES"
+    },
+    "question/71235631d1b593154dc5": {
+      "output": "YES"
+    },
+    "question/72d8acd6e75b8d4e8ff5": {
+      "output": "YES"
+    },
+    "question/72e3b5b23f0eeee31fd4": {
+      "output": "YES"
+    },
+    "question/72f41972c94182ffd654": {
+      "output": "TOP"
+    },
+    "question/73458e18aa0bf3c56a1c": {
+      "output": "YES"
+    },
+    "question/74759a3ab1f8907762cf": {
+      "output": "TOP"
+    },
+    "question/74d6dfd4c5c135f0df65": {
+      "output": "TOP"
+    },
+    "question/758b1fb98a5f9ae44b74": {
+      "output": "YES"
+    },
+    "question/760f2a7a771fc84f1b1f": {
+      "output": "YES"
+    },
+    "question/7a79269355ba2c4d0bcd": {
+      "output": "YES"
+    },
+    "question/7b0a18ea469564b3522e": {
+      "output": "YES"
+    },
+    "question/7bb21bc763f2f3077512": {
+      "output": "TOP"
+    },
+    "question/7f9d8faa2518e8e09df9": {
+      "output": "YES"
+    },
+    "question/7fe824297424337f6d53": {
+      "output": "YES"
+    },
+    "question/802506afe4eee3913adf": {
+      "output": "TOP"
+    },
+    "question/825c06a32160bc5382b6": {
+      "output": "YES"
+    },
+    "question/85b1f68a75e0953e32e7": {
+      "output": "YES"
+    },
+    "question/86d741b0ac623e7a3893": {
+      "output": "YES"
+    },
+    "question/87177bb85d7d897de8ce": {
+      "output": "TOP"
+    },
+    "question/89d4e99926adab315e43": {
+      "output": "YES"
+    },
+    "question/89d79e3a79adb8b6abcd": {
+      "output": "YES"
+    },
+    "question/8a02cfffd619757200de": {
+      "output": "YES"
+    },
+    "question/8a8d438e4a23153997ff": {
+      "output": "TOP"
+    },
+    "question/8b1c05fe654ad122193a": {
+      "output": "YES"
+    },
+    "question/8dc1f198d621468ba2bd": {
+      "output": "YES"
+    },
+    "question/8f8049456ee379893626": {
+      "output": "YES"
+    },
+    "question/91047763727a1dd14d07": {
+      "output": "TOP"
+    },
+    "question/916b024534b424945793": {
+      "output": "YES"
+    },
+    "question/91ca11e356cf6dc49c1a": {
+      "output": "YES"
+    },
+    "question/92366cc88e66c0088ee5": {
+      "output": "TOP"
+    },
+    "question/979a8e910cda1c0d8cb6": {
+      "output": "TOP"
+    },
+    "question/9b4c3741e8ed4c34d333": {
+      "output": "YES"
+    },
+    "question/9d463351193d8ee17a8c": {
+      "output": "YES"
+    },
+    "question/9d7c6a88caa9618e7667": {
+      "output": "TOP"
+    },
+    "question/9f8078c0a332e3eff156": {
+      "output": "YES"
+    },
+    "question/9f99c51d8e965d9136d2": {
+      "output": "YES"
+    },
+    "question/a03916ee2fe6aa76d928": {
+      "output": "YES"
+    },
+    "question/a8d3c5c7066e1207a70d": {
+      "output": "YES"
+    },
+    "question/a91b7f73e2eba66c56ef": {
+      "output": "YES"
+    },
+    "question/ac9bc8eb04e85bf72c65": {
+      "output": "TOP"
+    },
+    "question/ae36bfc5d2827d8e86e7": {
+      "output": "TOP"
+    },
+    "question/b179efb907dfcd51a2b6": {
+      "output": "TOP"
+    },
+    "question/b308e2e421e5b36de996": {
+      "output": "YES"
+    },
+    "question/b6867a6545506e8233d3": {
+      "output": "TOP"
+    },
+    "question/b750fd328aee4524b81e": {
+      "output": "TOP"
+    },
+    "question/b8d48237e27db959fcba": {
+      "output": "YES"
+    },
+    "question/b92be19eea0a1cd3928e": {
+      "output": "YES"
+    },
+    "question/b95b3da83271e2961e06": {
+      "output": "YES"
+    },
+    "question/bf1a08d71a6f846b4bb4": {
+      "output": "TOP"
+    },
+    "question/c2fc9fda6e59349a6c77": {
+      "output": "YES"
+    },
+    "question/c3d5a8a6a2837c2a1938": {
+      "output": "TOP"
+    },
+    "question/c840ea5cf2119c03ed80": {
+      "output": "YES"
+    },
+    "question/c84bbb088b4ba53e6b7a": {
+      "output": "YES"
+    },
+    "question/cae722a4b8e3b0ee35ae": {
+      "output": "TOP"
+    },
+    "question/d06f100d5e95dfc6ac2e": {
+      "output": "TOP"
+    },
+    "question/d4731a7d2444411be1e6": {
+      "output": "YES"
+    },
+    "question/d5ec1bffe23bbe5e3509": {
+      "output": "YES"
+    },
+    "question/d6210e93231e9895d287": {
+      "output": "YES"
+    },
+    "question/d79e1ce6ec12ed48cb58": {
+      "output": "YES"
+    },
+    "question/d83c8c9396b5cd803ba3": {
+      "output": "YES"
+    },
+    "question/dd04cb793ac456f0af12": {
+      "output": "YES"
+    },
+    "question/de5f1a3a39efaf01c7c3": {
+      "output": "YES"
+    },
+    "question/de7fd82483730683b3c4": {
+      "output": "YES"
+    },
+    "question/e49169eda736786860d9": {
+      "output": "TOP"
+    },
+    "question/e759b515f2ab702f1c93": {
+      "output": "TOP"
+    },
+    "question/e83b1531fcf570d45277": {
+      "output": "TOP"
+    },
+    "question/e87c8d22085f373480a4": {
+      "output": "TOP"
+    },
+    "question/ef607ebda1743dd69d76": {
+      "output": "TOP"
+    },
+    "question/f0b62331abb05cca9993": {
+      "output": "TOP"
+    },
+    "question/f1dc1c0fa33640573b92": {
+      "output": "YES"
+    },
+    "question/f4415714011cffa80349": {
+      "output": "YES"
+    },
+    "question/f7819d5fffc05907a807": {
+      "output": "TOP"
+    },
+    "question/fb1d09be57dcd3655f60": {
+      "output": "YES"
+    },
+    "question/fe1f2efc7a5af6286117": {
+      "output": "YES"
+    },
+    "question/ff66dc9753d8e5b8148f": {
+      "output": "YES"
+    }
+  }
+}

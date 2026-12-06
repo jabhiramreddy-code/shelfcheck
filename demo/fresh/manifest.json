@@ -1,0 +1,83 @@
+{
+  "pairs": [
+    {
+      "cases": [
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "60dd1cf38a9ab291aad1",
+          "image": "images/60dd1cf38a9ab291aad1.png",
+          "question": "On the top shelf, is VELTO to the left of UMBERA? Reply with YES or NO only.",
+          "scene": [
+            [
+              "UMBERA",
+              "VELTO",
+              "MELLOX",
+              "MELLOX",
+              "MELLOX",
+              "SOVEN"
+            ],
+            [
+              "SOVEN",
+              "SOVEN",
+              "TAVEN",
+              "KIRVA",
+              "KIRVA",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "31e94980906d47c60a68422dd001251646d742f92d7afa714a64ac96d8a4c57b"
+        },
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "d9a2cccbeea6322fb224",
+          "image": "images/d9a2cccbeea6322fb224.png",
+          "question": "On the top shelf, is VELTO to the left of UMBERA? Reply with YES or NO only.",
+          "scene": [
+            [
+              "VELTO",
+              "UMBERA",
+              "MELLOX",
+              "MELLOX",
+              "MELLOX",
+              "SOVEN"
+            ],
+            [
+              "SOVEN",
+              "SOVEN",
+              "TAVEN",
+              "KIRVA",
+              "KIRVA",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "05a41bf50bc02489939e532f53ef615d37736f6eda2f573e2b9d5bca472afb0a"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "id": "p43",
+      "rule": {
+        "other": "UMBERA",
+        "row": 0,
+        "skill": "position",
+        "target": "VELTO"
+      },
+      "seed": 43,
+      "skill": "position"
+    }
+  ],
+  "seed": 43,
+  "version": 1
+}

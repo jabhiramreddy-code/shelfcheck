@@ -1,0 +1,922 @@
+{
+  "pairs": [
+    {
+      "cases": [
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "78e070f884537277cf08",
+          "image": "images/78e070f884537277cf08.png",
+          "question": "On the bottom shelf, is SOVEN to the left of KIRVA? Reply with YES or NO only.",
+          "scene": [
+            [
+              "BRINTO",
+              "MELLOX",
+              "VELTO",
+              "NORVI",
+              "UMBERA",
+              "UMBERA"
+            ],
+            [
+              "TAVEN",
+              "KIRVA",
+              "TAVEN",
+              "SOVEN",
+              "VELTO",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "dc1c49269cab5e2055bb49486bd506490de549d931ee4849a1de7eeafc4b2ee4"
+        },
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "690ebf2a3c4c6cfb7157",
+          "image": "images/690ebf2a3c4c6cfb7157.png",
+          "question": "On the bottom shelf, is SOVEN to the left of KIRVA? Reply with YES or NO only.",
+          "scene": [
+            [
+              "BRINTO",
+              "MELLOX",
+              "VELTO",
+              "NORVI",
+              "UMBERA",
+              "UMBERA"
+            ],
+            [
+              "TAVEN",
+              "SOVEN",
+              "TAVEN",
+              "KIRVA",
+              "VELTO",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "5c25d6b64eb56c250b9c1447f3d98f7f3000da6d30ecc3246557d21c4c86cc32"
+        }
+      ],
+      "edit": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "id": "p1000",
+      "rule": {
+        "other": "KIRVA",
+        "row": 1,
+        "skill": "position",
+        "target": "SOVEN"
+      },
+      "seed": 1000,
+      "skill": "position"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "fabfbf19b375ab773753",
+          "image": "images/fabfbf19b375ab773753.png",
+          "question": "The top shelf requires VELTO and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "VELTO",
+              "SOVEN",
+              "KIRVA",
+              "BRINTO",
+              "UMBERA",
+              "NORVI"
+            ],
+            [
+              "UMBERA",
+              "KIRVA",
+              "TAVEN",
+              "KIRVA",
+              "MELLOX",
+              "UMBERA"
+            ]
+          ],
+          "sha256": "6fbba1b84ad12abc991a1cfec4cc07e32c4b395c57a22bb1434d51786eb8dc45"
+        },
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "d2c356cf327d9a280cb9",
+          "image": "images/d2c356cf327d9a280cb9.png",
+          "question": "The top shelf requires VELTO and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "VELTO",
+              "NORVI",
+              "KIRVA",
+              "BRINTO",
+              "UMBERA",
+              "SOVEN"
+            ],
+            [
+              "UMBERA",
+              "KIRVA",
+              "TAVEN",
+              "KIRVA",
+              "MELLOX",
+              "UMBERA"
+            ]
+          ],
+          "sha256": "cbda1eb1b5d410500efccb5f27767c112533d83946611ed5ff47f8cfb2f5ae38"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "id": "p1001",
+      "rule": {
+        "other": "SOVEN",
+        "row": 0,
+        "skill": "adjacency",
+        "target": "VELTO"
+      },
+      "seed": 1001,
+      "skill": "adjacency"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "TOP"
+          ],
+          "id": "69582c221b3188fcda01",
+          "image": "images/69582c221b3188fcda01.png",
+          "question": "Which shelf has more SOVEN packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "SOVEN",
+              "UMBERA",
+              "BRINTO",
+              "KIRVA",
+              "VELTO",
+              "SOVEN"
+            ],
+            [
+              "MELLOX",
+              "VELTO",
+              "VELTO",
+              "BRINTO",
+              "SOVEN",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "3c6b48d54017a449be8a67ea4539f10f2e51dc54888ccf4172c90a44e91f59b5"
+        },
+        {
+          "accepted": [
+            "BOTTOM"
+          ],
+          "id": "9919de1e53c46807ff68",
+          "image": "images/9919de1e53c46807ff68.png",
+          "question": "Which shelf has more SOVEN packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "SOVEN",
+              "UMBERA",
+              "BRINTO",
+              "KIRVA",
+              "VELTO",
+              "VELTO"
+            ],
+            [
+              "MELLOX",
+              "VELTO",
+              "SOVEN",
+              "BRINTO",
+              "SOVEN",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "14023d0d89f301850934097692accabb66e525b07d43049ba598bd92c8583884"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "id": "p1002",
+      "rule": {
+        "skill": "count",
+        "target": "SOVEN"
+      },
+      "seed": 1002,
+      "skill": "count"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "9ec509223259a1875076",
+          "image": "images/9ec509223259a1875076.png",
+          "question": "On the top shelf, is BRINTO to the left of MELLOX? Reply with YES or NO only.",
+          "scene": [
+            [
+              "UMBERA",
+              "MELLOX",
+              "BRINTO",
+              "TAVEN",
+              "UMBERA",
+              "NORVI"
+            ],
+            [
+              "TAVEN",
+              "VELTO",
+              "KIRVA",
+              "VELTO",
+              "UMBERA",
+              "NORVI"
+            ]
+          ],
+          "sha256": "869e72ae1e069c1687fab5470fe4e16ddb4a9e6285f9562090cbc42f1f2d9e68"
+        },
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "1266628362f8abdec14f",
+          "image": "images/1266628362f8abdec14f.png",
+          "question": "On the top shelf, is BRINTO to the left of MELLOX? Reply with YES or NO only.",
+          "scene": [
+            [
+              "UMBERA",
+              "BRINTO",
+              "MELLOX",
+              "TAVEN",
+              "UMBERA",
+              "NORVI"
+            ],
+            [
+              "TAVEN",
+              "VELTO",
+              "KIRVA",
+              "VELTO",
+              "UMBERA",
+              "NORVI"
+            ]
+          ],
+          "sha256": "3c4958ca3b2cbd3c5882e3bc084555c302a70e2ca371503f365170bc6aa008c0"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "id": "p1003",
+      "rule": {
+        "other": "MELLOX",
+        "row": 0,
+        "skill": "position",
+        "target": "BRINTO"
+      },
+      "seed": 1003,
+      "skill": "position"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "ff2827d7a8e3739d7e74",
+          "image": "images/ff2827d7a8e3739d7e74.png",
+          "question": "The bottom shelf requires SOVEN and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "TAVEN",
+              "TAVEN",
+              "TAVEN",
+              "UMBERA",
+              "NORVI",
+              "BRINTO"
+            ],
+            [
+              "SOVEN",
+              "VELTO",
+              "KIRVA",
+              "KIRVA",
+              "UMBERA",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "c05023dd4780ee16cd38c83529425d52b5dfb73642383210a69ac95f6e8c3f38"
+        },
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "8850dabf29645482e770",
+          "image": "images/8850dabf29645482e770.png",
+          "question": "The bottom shelf requires SOVEN and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "TAVEN",
+              "TAVEN",
+              "TAVEN",
+              "UMBERA",
+              "NORVI",
+              "BRINTO"
+            ],
+            [
+              "SOVEN",
+              "MELLOX",
+              "KIRVA",
+              "KIRVA",
+              "UMBERA",
+              "VELTO"
+            ]
+          ],
+          "sha256": "48cc1b4c734f2aae62c1ee60528b60180dbecd5213ca977ed79326b399034ca8"
+        }
+      ],
+      "edit": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "id": "p1004",
+      "rule": {
+        "other": "VELTO",
+        "row": 1,
+        "skill": "adjacency",
+        "target": "SOVEN"
+      },
+      "seed": 1004,
+      "skill": "adjacency"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "TOP"
+          ],
+          "id": "467243d073484c0a4413",
+          "image": "images/467243d073484c0a4413.png",
+          "question": "Which shelf has more BRINTO packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "BRINTO",
+              "BRINTO",
+              "TAVEN",
+              "VELTO",
+              "KIRVA",
+              "MELLOX"
+            ],
+            [
+              "BRINTO",
+              "NORVI",
+              "NORVI",
+              "MELLOX",
+              "TAVEN",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "325bee71f98368e1e35c7fc3638f98cd4976b006763260724500f932fadc5735"
+        },
+        {
+          "accepted": [
+            "BOTTOM"
+          ],
+          "id": "5be3ebe5d5e8b4e2c286",
+          "image": "images/5be3ebe5d5e8b4e2c286.png",
+          "question": "Which shelf has more BRINTO packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "TAVEN",
+              "BRINTO",
+              "TAVEN",
+              "VELTO",
+              "KIRVA",
+              "MELLOX"
+            ],
+            [
+              "BRINTO",
+              "NORVI",
+              "NORVI",
+              "MELLOX",
+              "BRINTO",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "71d871df3d1eb835ecc4a3fab2948220eda1c2d3dbadf94f77bb5404980caf8a"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "id": "p1005",
+      "rule": {
+        "skill": "count",
+        "target": "BRINTO"
+      },
+      "seed": 1005,
+      "skill": "count"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "958b3b3b5a73f7a14b6d",
+          "image": "images/958b3b3b5a73f7a14b6d.png",
+          "question": "On the top shelf, is KIRVA to the left of VELTO? Reply with YES or NO only.",
+          "scene": [
+            [
+              "VELTO",
+              "UMBERA",
+              "KIRVA",
+              "UMBERA",
+              "MELLOX",
+              "MELLOX"
+            ],
+            [
+              "SOVEN",
+              "NORVI",
+              "NORVI",
+              "NORVI",
+              "TAVEN",
+              "UMBERA"
+            ]
+          ],
+          "sha256": "9d85431543c6f0f646774f9085454b3561353f551f862d249a1326ca0afd117a"
+        },
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "edf3364d30ba4220ed2e",
+          "image": "images/edf3364d30ba4220ed2e.png",
+          "question": "On the top shelf, is KIRVA to the left of VELTO? Reply with YES or NO only.",
+          "scene": [
+            [
+              "KIRVA",
+              "UMBERA",
+              "VELTO",
+              "UMBERA",
+              "MELLOX",
+              "MELLOX"
+            ],
+            [
+              "SOVEN",
+              "NORVI",
+              "NORVI",
+              "NORVI",
+              "TAVEN",
+              "UMBERA"
+            ]
+          ],
+          "sha256": "389acf08d78461ed1100baf0d9f67feeb8a2093d2e6d97678d4a608749cdcaff"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "id": "p1006",
+      "rule": {
+        "other": "VELTO",
+        "row": 0,
+        "skill": "position",
+        "target": "KIRVA"
+      },
+      "seed": 1006,
+      "skill": "position"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "d10249404430e792b8c2",
+          "image": "images/d10249404430e792b8c2.png",
+          "question": "The top shelf requires VELTO and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "TAVEN",
+              "MELLOX",
+              "VELTO",
+              "TAVEN",
+              "SOVEN",
+              "BRINTO"
+            ],
+            [
+              "TAVEN",
+              "MELLOX",
+              "BRINTO",
+              "NORVI",
+              "BRINTO",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "72876909c8ed6706226ec3d1d08c0f795472999b150877f77dedbfdc431f9125"
+        },
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "fb58043d750a5e223613",
+          "image": "images/fb58043d750a5e223613.png",
+          "question": "The top shelf requires VELTO and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "TAVEN",
+              "MELLOX",
+              "VELTO",
+              "SOVEN",
+              "TAVEN",
+              "BRINTO"
+            ],
+            [
+              "TAVEN",
+              "MELLOX",
+              "BRINTO",
+              "NORVI",
+              "BRINTO",
+              "MELLOX"
+            ]
+          ],
+          "sha256": "801bd579be5f634517ee680bc166d4cca9a7353c38e3b820bfaa59eb0014cd2b"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "id": "p1007",
+      "rule": {
+        "other": "SOVEN",
+        "row": 0,
+        "skill": "adjacency",
+        "target": "VELTO"
+      },
+      "seed": 1007,
+      "skill": "adjacency"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "BOTTOM"
+          ],
+          "id": "ce511d6d0897ebd9a6e3",
+          "image": "images/ce511d6d0897ebd9a6e3.png",
+          "question": "Which shelf has more BRINTO packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "SOVEN",
+              "BRINTO",
+              "SOVEN",
+              "NORVI",
+              "KIRVA",
+              "MELLOX"
+            ],
+            [
+              "SOVEN",
+              "BRINTO",
+              "BRINTO",
+              "NORVI",
+              "MELLOX",
+              "VELTO"
+            ]
+          ],
+          "sha256": "0be03f1210c70600778e0f679ffa3b972701b4935c4ccacdcaf91b21fa6854f5"
+        },
+        {
+          "accepted": [
+            "TOP"
+          ],
+          "id": "d074c9918e8868dd85e8",
+          "image": "images/d074c9918e8868dd85e8.png",
+          "question": "Which shelf has more BRINTO packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "SOVEN",
+              "BRINTO",
+              "BRINTO",
+              "NORVI",
+              "KIRVA",
+              "MELLOX"
+            ],
+            [
+              "SOVEN",
+              "BRINTO",
+              "SOVEN",
+              "NORVI",
+              "MELLOX",
+              "VELTO"
+            ]
+          ],
+          "sha256": "739d9ce53513c1123e26bfeed72a88f3806467a034ad9f42db4fd55df625fb21"
+        }
+      ],
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "id": "p1008",
+      "rule": {
+        "skill": "count",
+        "target": "BRINTO"
+      },
+      "seed": 1008,
+      "skill": "count"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "b4a34221340c1d1c00e1",
+          "image": "images/b4a34221340c1d1c00e1.png",
+          "question": "On the top shelf, is UMBERA to the left of VELTO? Reply with YES or NO only.",
+          "scene": [
+            [
+              "SOVEN",
+              "UMBERA",
+              "SOVEN",
+              "VELTO",
+              "KIRVA",
+              "MELLOX"
+            ],
+            [
+              "TAVEN",
+              "KIRVA",
+              "TAVEN",
+              "NORVI",
+              "NORVI",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "7e572a822726e0171d8f3ba8eb6d599ae516261214bb426e85beb07c4f3a9b79"
+        },
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "b43632085004e99f6107",
+          "image": "images/b43632085004e99f6107.png",
+          "question": "On the top shelf, is UMBERA to the left of VELTO? Reply with YES or NO only.",
+          "scene": [
+            [
+              "SOVEN",
+              "VELTO",
+              "SOVEN",
+              "UMBERA",
+              "KIRVA",
+              "MELLOX"
+            ],
+            [
+              "TAVEN",
+              "KIRVA",
+              "TAVEN",
+              "NORVI",
+              "NORVI",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "c1ab4b68ff732fbf6af0ce9cd70eead3d4f42f7e03f0d3d07181f0217cf99d2a"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "id": "p1009",
+      "rule": {
+        "other": "VELTO",
+        "row": 0,
+        "skill": "position",
+        "target": "UMBERA"
+      },
+      "seed": 1009,
+      "skill": "position"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "d5d2db02a8345e688b41",
+          "image": "images/d5d2db02a8345e688b41.png",
+          "question": "The top shelf requires TAVEN and MELLOX to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "TAVEN",
+              "MELLOX",
+              "BRINTO",
+              "UMBERA",
+              "NORVI",
+              "NORVI"
+            ],
+            [
+              "UMBERA",
+              "NORVI",
+              "VELTO",
+              "SOVEN",
+              "KIRVA",
+              "SOVEN"
+            ]
+          ],
+          "sha256": "6adab1154730d1cdc5134f928abc9b8708f08be854bb27eaae5b6da61472bb7d"
+        },
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "56bc4145e77e9da779c7",
+          "image": "images/56bc4145e77e9da779c7.png",
+          "question": "The top shelf requires TAVEN and MELLOX to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+          "scene": [
+            [
+              "TAVEN",
+              "UMBERA",
+              "BRINTO",
+              "MELLOX",
+              "NORVI",
+              "NORVI"
+            ],
+            [
+              "UMBERA",
+              "NORVI",
+              "VELTO",
+              "SOVEN",
+              "KIRVA",
+              "SOVEN"
+            ]
+          ],
+          "sha256": "b60b0f1d385abdee24df9f9be2882a91ecc21a626415c64d1cbad2777c34aeb2"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "id": "p1010",
+      "rule": {
+        "other": "MELLOX",
+        "row": 0,
+        "skill": "adjacency",
+        "target": "TAVEN"
+      },
+      "seed": 1010,
+      "skill": "adjacency"
+    },
+    {
+      "cases": [
+        {
+          "accepted": [
+            "TOP"
+          ],
+          "id": "b714c97c9c70153b9809",
+          "image": "images/b714c97c9c70153b9809.png",
+          "question": "Which shelf has more KIRVA packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "MELLOX",
+              "KIRVA",
+              "SOVEN",
+              "KIRVA",
+              "NORVI",
+              "TAVEN"
+            ],
+            [
+              "KIRVA",
+              "NORVI",
+              "SOVEN",
+              "VELTO",
+              "TAVEN",
+              "NORVI"
+            ]
+          ],
+          "sha256": "0ab66875ef37cfe73e8afa8aa60e890df02ba3ac9ecef7a130162f920b990327"
+        },
+        {
+          "accepted": [
+            "BOTTOM"
+          ],
+          "id": "00c6dffe9a770c03a94a",
+          "image": "images/00c6dffe9a770c03a94a.png",
+          "question": "Which shelf has more KIRVA packages? Reply with TOP or BOTTOM only.",
+          "scene": [
+            [
+              "MELLOX",
+              "NORVI",
+              "SOVEN",
+              "KIRVA",
+              "NORVI",
+              "TAVEN"
+            ],
+            [
+              "KIRVA",
+              "NORVI",
+              "SOVEN",
+              "VELTO",
+              "TAVEN",
+              "KIRVA"
+            ]
+          ],
+          "sha256": "fb4a72e51870286708088121ae3de311ef4f202be9da7084252c113c5531dc2d"
+        }
+      ],
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "id": "p1011",
+      "rule": {
+        "skill": "count",
+        "target": "KIRVA"
+      },
+      "seed": 1011,
+      "skill": "count"
+    }
+  ],
+  "seed": 1000,
+  "version": 1
+}

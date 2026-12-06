@@ -1,0 +1,83 @@
+{
+  "pairs": [
+    {
+      "cases": [
+        {
+          "accepted": [
+            "NO"
+          ],
+          "id": "5c806dc82d2aac7e70db",
+          "image": "images/5c806dc82d2aac7e70db.png",
+          "question": "On the bottom shelf, is NORVI to the left of VELTO? Reply with YES or NO only.",
+          "scene": [
+            [
+              "MELLOX",
+              "TAVEN",
+              "KIRVA",
+              "BRINTO",
+              "KIRVA",
+              "UMBERA"
+            ],
+            [
+              "VELTO",
+              "NORVI",
+              "UMBERA",
+              "SOVEN",
+              "SOVEN",
+              "UMBERA"
+            ]
+          ],
+          "sha256": "6f40595f971e9a8edac870498909fcdfa3c4a66b5f3490aacb6765df51a5b0d3"
+        },
+        {
+          "accepted": [
+            "YES"
+          ],
+          "id": "b344305865e6f14331e4",
+          "image": "images/b344305865e6f14331e4.png",
+          "question": "On the bottom shelf, is NORVI to the left of VELTO? Reply with YES or NO only.",
+          "scene": [
+            [
+              "MELLOX",
+              "TAVEN",
+              "KIRVA",
+              "BRINTO",
+              "KIRVA",
+              "UMBERA"
+            ],
+            [
+              "NORVI",
+              "VELTO",
+              "UMBERA",
+              "SOVEN",
+              "SOVEN",
+              "UMBERA"
+            ]
+          ],
+          "sha256": "5b7a9088394006a29f6ee4d470308774c8b65321c6f8787c4e6443823fcfc84a"
+        }
+      ],
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "id": "p42",
+      "rule": {
+        "other": "VELTO",
+        "row": 1,
+        "skill": "position",
+        "target": "NORVI"
+      },
+      "seed": 42,
+      "skill": "position"
+    }
+  ],
+  "seed": 42,
+  "version": 1
+}

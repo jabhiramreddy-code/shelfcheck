@@ -1,0 +1,1878 @@
+{
+  "attempts": 240,
+  "budget": 240,
+  "constant_baseline": {
+    "adjacency": {
+      "api_failure": 0,
+      "correct": 20,
+      "coverage": 1.0,
+      "images": 40,
+      "invalid": 0,
+      "missing": 0,
+      "paired_accuracy": 0.0,
+      "paired_correct": 0,
+      "paired_coverage": 1.0,
+      "pairs": 20,
+      "per_image_accuracy": 0.5,
+      "wrong": 20
+    },
+    "all": {
+      "api_failure": 0,
+      "correct": 60,
+      "coverage": 1.0,
+      "images": 120,
+      "invalid": 0,
+      "missing": 0,
+      "paired_accuracy": 0.0,
+      "paired_correct": 0,
+      "paired_coverage": 1.0,
+      "pairs": 60,
+      "per_image_accuracy": 0.5,
+      "wrong": 60
+    },
+    "count": {
+      "api_failure": 0,
+      "correct": 20,
+      "coverage": 1.0,
+      "images": 40,
+      "invalid": 0,
+      "missing": 0,
+      "paired_accuracy": 0.0,
+      "paired_correct": 0,
+      "paired_coverage": 1.0,
+      "pairs": 20,
+      "per_image_accuracy": 0.5,
+      "wrong": 20
+    },
+    "position": {
+      "api_failure": 0,
+      "correct": 20,
+      "coverage": 1.0,
+      "images": 40,
+      "invalid": 0,
+      "missing": 0,
+      "paired_accuracy": 0.0,
+      "paired_correct": 0,
+      "paired_coverage": 1.0,
+      "pairs": 20,
+      "per_image_accuracy": 0.5,
+      "wrong": 20
+    }
+  },
+  "failure_examples": [
+    {
+      "case": "00453a50a45ecdbea15e",
+      "edit": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/00453a50a45ecdbea15e.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is MELLOX to the left of NORVI? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "72d8acd6e75b8d4e8ff5",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/72d8acd6e75b8d4e8ff5.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is TAVEN to the left of MELLOX? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "916b024534b424945793",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/916b024534b424945793.png",
+      "mode": "question",
+      "question": "The bottom shelf requires VELTO and TAVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "b308e2e421e5b36de996",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/b308e2e421e5b36de996.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is VELTO to the left of KIRVA? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "8f8049456ee379893626",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/8f8049456ee379893626.png",
+      "mode": "image",
+      "question": "The top shelf requires NORVI and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "28551c379a331e1e789f",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/28551c379a331e1e789f.png",
+      "mode": "question",
+      "question": "On the top shelf, is VELTO to the left of BRINTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "5eb5a0c8e340cd2cdcba",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/5eb5a0c8e340cd2cdcba.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is KIRVA to the left of NORVI? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "760f2a7a771fc84f1b1f",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/760f2a7a771fc84f1b1f.png",
+      "mode": "question",
+      "question": "On the top shelf, is TAVEN to the left of SOVEN? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "54b824a230981d4da37e",
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/54b824a230981d4da37e.png",
+      "mode": "question",
+      "question": "The bottom shelf requires TAVEN and BRINTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "c3d5a8a6a2837c2a1938",
+      "edit": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/c3d5a8a6a2837c2a1938.png",
+      "mode": "question",
+      "question": "Which shelf has more VELTO packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "e83b1531fcf570d45277",
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/e83b1531fcf570d45277.png",
+      "mode": "question",
+      "question": "Which shelf has more VELTO packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "e49169eda736786860d9",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/e49169eda736786860d9.png",
+      "mode": "question",
+      "question": "Which shelf has more MELLOX packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "cae722a4b8e3b0ee35ae",
+      "edit": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/cae722a4b8e3b0ee35ae.png",
+      "mode": "question",
+      "question": "Which shelf has more SOVEN packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "69a4c859b10bf9f49563",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/69a4c859b10bf9f49563.png",
+      "mode": "image",
+      "question": "Which shelf has more SOVEN packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "9b4c3741e8ed4c34d333",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/9b4c3741e8ed4c34d333.png",
+      "mode": "question",
+      "question": "The top shelf requires TAVEN and UMBERA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "043a701025fad6421da8",
+      "edit": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/043a701025fad6421da8.png",
+      "mode": "question",
+      "question": "The bottom shelf requires MELLOX and BRINTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "9f99c51d8e965d9136d2",
+      "edit": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/9f99c51d8e965d9136d2.png",
+      "mode": "question",
+      "question": "The top shelf requires MELLOX and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "73458e18aa0bf3c56a1c",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/73458e18aa0bf3c56a1c.png",
+      "mode": "question",
+      "question": "The top shelf requires KIRVA and UMBERA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "72f41972c94182ffd654",
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/72f41972c94182ffd654.png",
+      "mode": "image",
+      "question": "Which shelf has more MELLOX packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "25d7aad107f738c56240",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/25d7aad107f738c56240.png",
+      "mode": "question",
+      "question": "On the top shelf, is NORVI to the left of VELTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "0a40ed842e10203216ff",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/0a40ed842e10203216ff.png",
+      "mode": "image",
+      "question": "The bottom shelf requires MELLOX and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "8a02cfffd619757200de",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/8a02cfffd619757200de.png",
+      "mode": "question",
+      "question": "The top shelf requires KIRVA and TAVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "91ca11e356cf6dc49c1a",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/91ca11e356cf6dc49c1a.png",
+      "mode": "question",
+      "question": "The bottom shelf requires UMBERA and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "de5f1a3a39efaf01c7c3",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/de5f1a3a39efaf01c7c3.png",
+      "mode": "question",
+      "question": "On the top shelf, is SOVEN to the left of UMBERA? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "42041f79b8c087ca5317",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/42041f79b8c087ca5317.png",
+      "mode": "question",
+      "question": "The bottom shelf requires VELTO and NORVI to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "4754ef3bdce5f0464071",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/4754ef3bdce5f0464071.png",
+      "mode": "image",
+      "question": "On the top shelf, is TAVEN to the left of SOVEN? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "d5ec1bffe23bbe5e3509",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/d5ec1bffe23bbe5e3509.png",
+      "mode": "question",
+      "question": "The top shelf requires VELTO and UMBERA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "825c06a32160bc5382b6",
+      "edit": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/825c06a32160bc5382b6.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is VELTO to the left of BRINTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "87177bb85d7d897de8ce",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/87177bb85d7d897de8ce.png",
+      "mode": "question",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "825c06a32160bc5382b6",
+      "edit": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/825c06a32160bc5382b6.png",
+      "mode": "image",
+      "question": "On the bottom shelf, is VELTO to the left of BRINTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "d06f100d5e95dfc6ac2e",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/d06f100d5e95dfc6ac2e.png",
+      "mode": "question",
+      "question": "Which shelf has more VELTO packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "f4415714011cffa80349",
+      "edit": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/f4415714011cffa80349.png",
+      "mode": "question",
+      "question": "The top shelf requires UMBERA and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "e87c8d22085f373480a4",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/e87c8d22085f373480a4.png",
+      "mode": "question",
+      "question": "Which shelf has more UMBERA packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "8f8049456ee379893626",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/8f8049456ee379893626.png",
+      "mode": "question",
+      "question": "The top shelf requires NORVI and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "72d8acd6e75b8d4e8ff5",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/72d8acd6e75b8d4e8ff5.png",
+      "mode": "image",
+      "question": "On the bottom shelf, is TAVEN to the left of MELLOX? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "4754ef3bdce5f0464071",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/4754ef3bdce5f0464071.png",
+      "mode": "question",
+      "question": "On the top shelf, is TAVEN to the left of SOVEN? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "89d4e99926adab315e43",
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/89d4e99926adab315e43.png",
+      "mode": "question",
+      "question": "On the top shelf, is BRINTO to the left of VELTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "91047763727a1dd14d07",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/91047763727a1dd14d07.png",
+      "mode": "image",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "38a33ad4620bdde7042a",
+      "edit": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/38a33ad4620bdde7042a.png",
+      "mode": "question",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "72f41972c94182ffd654",
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/72f41972c94182ffd654.png",
+      "mode": "question",
+      "question": "Which shelf has more MELLOX packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "3727cdc49c436cfe1713",
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/3727cdc49c436cfe1713.png",
+      "mode": "question",
+      "question": "The bottom shelf requires BRINTO and KIRVA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "89d4e99926adab315e43",
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/89d4e99926adab315e43.png",
+      "mode": "image",
+      "question": "On the top shelf, is BRINTO to the left of VELTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "4c7b7aa20bd7a2cd2732",
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/4c7b7aa20bd7a2cd2732.png",
+      "mode": "question",
+      "question": "On the top shelf, is UMBERA to the left of VELTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "54b824a230981d4da37e",
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/54b824a230981d4da37e.png",
+      "mode": "image",
+      "question": "The bottom shelf requires TAVEN and BRINTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "42041f79b8c087ca5317",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/42041f79b8c087ca5317.png",
+      "mode": "image",
+      "question": "The bottom shelf requires VELTO and NORVI to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "e87c8d22085f373480a4",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/e87c8d22085f373480a4.png",
+      "mode": "image",
+      "question": "Which shelf has more UMBERA packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "282ad4be6252377d2a61",
+      "edit": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/282ad4be6252377d2a61.png",
+      "mode": "question",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "9d463351193d8ee17a8c",
+      "edit": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/9d463351193d8ee17a8c.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is SOVEN to the left of NORVI? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "85b1f68a75e0953e32e7",
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/85b1f68a75e0953e32e7.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is UMBERA to the left of TAVEN? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "ac9bc8eb04e85bf72c65",
+      "edit": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/ac9bc8eb04e85bf72c65.png",
+      "mode": "question",
+      "question": "Which shelf has more BRINTO packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "60f9beaefff899aa8964",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/60f9beaefff899aa8964.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is VELTO to the left of KIRVA? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "a8d3c5c7066e1207a70d",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/a8d3c5c7066e1207a70d.png",
+      "mode": "question",
+      "question": "On the top shelf, is SOVEN to the left of TAVEN? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "21061750c71d35611db0",
+      "edit": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/21061750c71d35611db0.png",
+      "mode": "question",
+      "question": "Which shelf has more TAVEN packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "53a448ed3dd6b340035f",
+      "edit": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/53a448ed3dd6b340035f.png",
+      "mode": "question",
+      "question": "Which shelf has more MELLOX packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "f7819d5fffc05907a807",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/f7819d5fffc05907a807.png",
+      "mode": "question",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "6ec0526388f2c34bd700",
+      "edit": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/6ec0526388f2c34bd700.png",
+      "mode": "image",
+      "question": "The bottom shelf requires NORVI and MELLOX to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "72e3b5b23f0eeee31fd4",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/72e3b5b23f0eeee31fd4.png",
+      "mode": "question",
+      "question": "The top shelf requires MELLOX and TAVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "69a4c859b10bf9f49563",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/69a4c859b10bf9f49563.png",
+      "mode": "question",
+      "question": "Which shelf has more SOVEN packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "b308e2e421e5b36de996",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/b308e2e421e5b36de996.png",
+      "mode": "image",
+      "question": "On the bottom shelf, is VELTO to the left of KIRVA? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "d4731a7d2444411be1e6",
+      "edit": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/d4731a7d2444411be1e6.png",
+      "mode": "question",
+      "question": "On the top shelf, is SOVEN to the left of BRINTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "de7fd82483730683b3c4",
+      "edit": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/de7fd82483730683b3c4.png",
+      "mode": "question",
+      "question": "The top shelf requires VELTO and KIRVA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "74d6dfd4c5c135f0df65",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/74d6dfd4c5c135f0df65.png",
+      "mode": "question",
+      "question": "Which shelf has more BRINTO packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "c84bbb088b4ba53e6b7a",
+      "edit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/c84bbb088b4ba53e6b7a.png",
+      "mode": "question",
+      "question": "The bottom shelf requires BRINTO and KIRVA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "b92be19eea0a1cd3928e",
+      "edit": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/b92be19eea0a1cd3928e.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is KIRVA to the left of VELTO? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "53a448ed3dd6b340035f",
+      "edit": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/53a448ed3dd6b340035f.png",
+      "mode": "image",
+      "question": "Which shelf has more MELLOX packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "802506afe4eee3913adf",
+      "edit": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/802506afe4eee3913adf.png",
+      "mode": "question",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "91047763727a1dd14d07",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/91047763727a1dd14d07.png",
+      "mode": "question",
+      "question": "Which shelf has more NORVI packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "9b4c3741e8ed4c34d333",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/9b4c3741e8ed4c34d333.png",
+      "mode": "image",
+      "question": "The top shelf requires TAVEN and UMBERA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "71235631d1b593154dc5",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/71235631d1b593154dc5.png",
+      "mode": "question",
+      "question": "On the top shelf, is VELTO to the left of NORVI? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "6ec0526388f2c34bd700",
+      "edit": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/6ec0526388f2c34bd700.png",
+      "mode": "question",
+      "question": "The bottom shelf requires NORVI and MELLOX to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "8dc1f198d621468ba2bd",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/8dc1f198d621468ba2bd.png",
+      "mode": "question",
+      "question": "The top shelf requires NORVI and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "86d741b0ac623e7a3893",
+      "edit": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/86d741b0ac623e7a3893.png",
+      "mode": "question",
+      "question": "The bottom shelf requires KIRVA and VELTO to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "69437dab022f41df15a6",
+      "edit": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/69437dab022f41df15a6.png",
+      "mode": "question",
+      "question": "Which shelf has more UMBERA packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    },
+    {
+      "case": "4b06526f0bcea5bb9e80",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/4b06526f0bcea5bb9e80.png",
+      "mode": "question",
+      "question": "On the bottom shelf, is MELLOX to the left of NORVI? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "position",
+      "status": "wrong"
+    },
+    {
+      "case": "0a40ed842e10203216ff",
+      "edit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/0a40ed842e10203216ff.png",
+      "mode": "question",
+      "question": "The bottom shelf requires MELLOX and SOVEN to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "d5ec1bffe23bbe5e3509",
+      "edit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        "NO"
+      ],
+      "image": "images/d5ec1bffe23bbe5e3509.png",
+      "mode": "image",
+      "question": "The top shelf requires VELTO and UMBERA to be immediately next to each other. Does it comply? Reply with YES or NO only.",
+      "response": "YES",
+      "skill": "adjacency",
+      "status": "wrong"
+    },
+    {
+      "case": "ae36bfc5d2827d8e86e7",
+      "edit": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "expected": [
+        "BOTTOM"
+      ],
+      "image": "images/ae36bfc5d2827d8e86e7.png",
+      "mode": "question",
+      "question": "Which shelf has more MELLOX packages? Reply with TOP or BOTTOM only.",
+      "response": "TOP",
+      "skill": "count",
+      "status": "wrong"
+    }
+  ],
+  "kind": "FIXTURE ONLY",
+  "model": "fixture-v1",
+  "scores": {
+    "image": {
+      "adjacency": {
+        "api_failure": 0,
+        "correct": 33,
+        "coverage": 1.0,
+        "images": 40,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.65,
+        "paired_correct": 13,
+        "paired_coverage": 1.0,
+        "pairs": 20,
+        "per_image_accuracy": 0.825,
+        "wrong": 7
+      },
+      "all": {
+        "api_failure": 0,
+        "correct": 103,
+        "coverage": 1.0,
+        "images": 120,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.7166666666666667,
+        "paired_correct": 43,
+        "paired_coverage": 1.0,
+        "pairs": 60,
+        "per_image_accuracy": 0.8583333333333333,
+        "wrong": 17
+      },
+      "count": {
+        "api_failure": 0,
+        "correct": 35,
+        "coverage": 1.0,
+        "images": 40,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.75,
+        "paired_correct": 15,
+        "paired_coverage": 1.0,
+        "pairs": 20,
+        "per_image_accuracy": 0.875,
+        "wrong": 5
+      },
+      "position": {
+        "api_failure": 0,
+        "correct": 35,
+        "coverage": 1.0,
+        "images": 40,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.75,
+        "paired_correct": 15,
+        "paired_coverage": 1.0,
+        "pairs": 20,
+        "per_image_accuracy": 0.875,
+        "wrong": 5
+      }
+    },
+    "question": {
+      "adjacency": {
+        "api_failure": 0,
+        "correct": 20,
+        "coverage": 1.0,
+        "images": 40,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.0,
+        "paired_correct": 0,
+        "paired_coverage": 1.0,
+        "pairs": 20,
+        "per_image_accuracy": 0.5,
+        "wrong": 20
+      },
+      "all": {
+        "api_failure": 0,
+        "correct": 60,
+        "coverage": 1.0,
+        "images": 120,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.0,
+        "paired_correct": 0,
+        "paired_coverage": 1.0,
+        "pairs": 60,
+        "per_image_accuracy": 0.5,
+        "wrong": 60
+      },
+      "count": {
+        "api_failure": 0,
+        "correct": 20,
+        "coverage": 1.0,
+        "images": 40,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.0,
+        "paired_correct": 0,
+        "paired_coverage": 1.0,
+        "pairs": 20,
+        "per_image_accuracy": 0.5,
+        "wrong": 20
+      },
+      "position": {
+        "api_failure": 0,
+        "correct": 20,
+        "coverage": 1.0,
+        "images": 40,
+        "invalid": 0,
+        "missing": 0,
+        "paired_accuracy": 0.0,
+        "paired_correct": 0,
+        "paired_coverage": 1.0,
+        "pairs": 20,
+        "per_image_accuracy": 0.5,
+        "wrong": 20
+      }
+    }
+  }
+}
